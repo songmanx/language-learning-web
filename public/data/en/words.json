@@ -3,10 +3,10 @@
     "word_id": "EN_N_0001",
     "prompt": "issue",
     "choices": [
-      "비록 ~일지라도",
-      "왜냐하면",
       "문제",
-      "기준"
+      "역할",
+      "이해하다",
+      "이것"
     ],
     "answer": "문제",
     "meaning": "문제",
@@ -17,10 +17,10 @@
     "word_id": "EN_N_0001",
     "prompt": "문제",
     "choices": [
+      "most",
       "issue",
-      "until",
-      "increase",
-      "include"
+      "handle",
+      "though"
     ],
     "answer": "issue",
     "meaning": "문제",
@@ -31,10 +31,10 @@
     "word_id": "EN_N_0002",
     "prompt": "policy",
     "choices": [
-      "정책",
-      "거의 없는 (불가산)",
-      "효과적인",
-      "그러므로"
+      "증거",
+      "주장",
+      "맥락",
+      "정책"
     ],
     "answer": "정책",
     "meaning": "정책",
@@ -45,10 +45,10 @@
     "word_id": "EN_N_0002",
     "prompt": "정책",
     "choices": [
+      "claim",
+      "cultural",
       "policy",
-      "responsibility",
-      "argument",
-      "clearly"
+      "when"
     ],
     "answer": "policy",
     "meaning": "정책",
@@ -59,9 +59,9 @@
     "word_id": "EN_N_0003",
     "prompt": "evidence",
     "choices": [
-      "관련시키다",
-      "부",
-      "너무",
+      "다양한",
+      "가정하다",
+      "모든 것",
       "증거"
     ],
     "answer": "증거",
@@ -73,10 +73,10 @@
     "word_id": "EN_N_0003",
     "prompt": "증거",
     "choices": [
-      "separately",
-      "principle",
-      "attitude",
-      "evidence"
+      "respond",
+      "later",
+      "evidence",
+      "argument"
     ],
     "answer": "evidence",
     "meaning": "증거",
@@ -87,10 +87,10 @@
     "word_id": "EN_N_0004",
     "prompt": "theory",
     "choices": [
-      "주요한",
-      "자주",
       "이론",
-      "나 자신"
+      "제공하다",
+      "불가능한",
+      "누구"
     ],
     "answer": "이론",
     "meaning": "이론",
@@ -101,10 +101,10 @@
     "word_id": "EN_N_0004",
     "prompt": "이론",
     "choices": [
-      "assume",
-      "significant",
       "theory",
-      "available"
+      "environment",
+      "basically",
+      "likely"
     ],
     "answer": "theory",
     "meaning": "이론",
@@ -116,9 +116,9 @@
     "prompt": "research",
     "choices": [
       "연구",
-      "거의 ~않다",
-      "의사소통",
-      "증가하다"
+      "저것",
+      "누구를",
+      "조심스럽게"
     ],
     "answer": "연구",
     "meaning": "연구",
@@ -129,10 +129,10 @@
     "word_id": "EN_N_0005",
     "prompt": "연구",
     "choices": [
+      "whereas",
       "research",
-      "risk",
-      "most",
-      "approach"
+      "therefore",
+      "interpret"
     ],
     "answer": "research",
     "meaning": "연구",
@@ -143,10 +143,10 @@
     "word_id": "EN_N_0006",
     "prompt": "analysis",
     "choices": [
-      "해로운",
-      "그것 자체",
+      "필수적인",
       "분석",
-      "심지어"
+      "필요한",
+      "누구"
     ],
     "answer": "분석",
     "meaning": "분석",
@@ -158,9 +158,9 @@
     "prompt": "분석",
     "choices": [
       "analysis",
-      "analyze",
       "claim",
-      "explain"
+      "decision",
+      "minor"
     ],
     "answer": "analysis",
     "meaning": "분석",
@@ -171,10 +171,10 @@
     "word_id": "EN_N_0007",
     "prompt": "approach",
     "choices": [
-      "영구적인",
+      "관련시키다",
+      "주장하다",
       "접근법",
-      "거의 ~않다",
-      "조절하다"
+      "단순한"
     ],
     "answer": "접근법",
     "meaning": "접근법",
@@ -185,10 +185,10 @@
     "word_id": "EN_N_0007",
     "prompt": "접근법",
     "choices": [
+      "depend",
+      "clearly",
       "approach",
-      "relevant",
-      "totally",
-      "improve"
+      "communication"
     ],
     "answer": "approach",
     "meaning": "접근법",
@@ -199,10 +199,10 @@
     "word_id": "EN_N_0008",
     "prompt": "method",
     "choices": [
-      "누구의",
-      "방법",
-      "위험",
-      "~하지 않는 한"
+      "그녀 자신",
+      "이용 가능한",
+      "중대한",
+      "방법"
     ],
     "answer": "방법",
     "meaning": "방법",
@@ -213,10 +213,10 @@
     "word_id": "EN_N_0008",
     "prompt": "방법",
     "choices": [
-      "permanent",
-      "involve",
-      "function",
-      "method"
+      "related",
+      "method",
+      "realize",
+      "instead"
     ],
     "answer": "method",
     "meaning": "방법",
@@ -228,9 +228,9 @@
     "prompt": "process",
     "choices": [
       "~전에",
-      "의사소통",
-      "과정",
-      "유지하다"
+      "어디에나",
+      "비록 ~일지라도",
+      "과정"
     ],
     "answer": "과정",
     "meaning": "과정",
@@ -241,10 +241,10 @@
     "word_id": "EN_N_0009",
     "prompt": "과정",
     "choices": [
-      "slow",
       "process",
-      "unlimited",
-      "even"
+      "later",
+      "produce",
+      "maintain"
     ],
     "answer": "process",
     "meaning": "과정",
@@ -255,10 +255,10 @@
     "word_id": "EN_N_0010",
     "prompt": "result",
     "choices": [
-      "성취하다",
+      "저기",
       "결과",
-      "아무것도 ~않다",
-      "분명히"
+      "너 자신",
+      "조절하다"
     ],
     "answer": "결과",
     "meaning": "결과",
@@ -270,9 +270,9 @@
     "prompt": "결과",
     "choices": [
       "result",
-      "again",
-      "seriously",
-      "separately"
+      "function",
+      "analyze",
+      "whenever"
     ],
     "answer": "result",
     "meaning": "결과",
@@ -283,10 +283,10 @@
     "word_id": "EN_N_0011",
     "prompt": "effect",
     "choices": [
-      "접근",
-      "영향",
-      "방법",
-      "의사소통"
+      "연구",
+      "여기다",
+      "그 자신",
+      "영향"
     ],
     "answer": "영향",
     "meaning": "영향",
@@ -297,10 +297,10 @@
     "word_id": "EN_N_0011",
     "prompt": "영향",
     "choices": [
+      "too",
       "effect",
-      "assume",
-      "quite",
-      "just"
+      "but",
+      "now"
     ],
     "answer": "effect",
     "meaning": "영향",
@@ -311,9 +311,9 @@
     "word_id": "EN_N_0012",
     "prompt": "cause",
     "choices": [
-      "그것 자체",
-      "지역의",
-      "일반적인",
+      "인식하다",
+      "이것들",
+      "아무도 ~않다",
       "원인"
     ],
     "answer": "원인",
@@ -325,9 +325,9 @@
     "word_id": "EN_N_0012",
     "prompt": "원인",
     "choices": [
+      "major",
       "cause",
-      "succeed",
-      "focus",
+      "everywhere",
       "temporary"
     ],
     "answer": "cause",
@@ -339,10 +339,10 @@
     "word_id": "EN_N_0013",
     "prompt": "factor",
     "choices": [
-      "결과를 낳다",
-      "제안하다",
+      "역할",
+      "하지만",
       "요인",
-      "강하게"
+      "~하는 동안"
     ],
     "answer": "요인",
     "meaning": "요인",
@@ -353,10 +353,10 @@
     "word_id": "EN_N_0013",
     "prompt": "요인",
     "choices": [
-      "understand",
-      "realize",
-      "similar",
-      "factor"
+      "himself",
+      "carefully",
+      "factor",
+      "generally"
     ],
     "answer": "factor",
     "meaning": "요인",
@@ -367,10 +367,10 @@
     "word_id": "EN_N_0014",
     "prompt": "role",
     "choices": [
-      "특히",
+      "두 번",
+      "부",
       "역할",
-      "무엇",
-      "필요한"
+      "반응하다"
     ],
     "answer": "역할",
     "meaning": "역할",
@@ -381,10 +381,10 @@
     "word_id": "EN_N_0014",
     "prompt": "역할",
     "choices": [
-      "cause",
-      "collective",
       "role",
-      "then"
+      "challenge",
+      "even",
+      "once"
     ],
     "answer": "role",
     "meaning": "역할",
@@ -395,10 +395,10 @@
     "word_id": "EN_N_0015",
     "prompt": "responsibility",
     "choices": [
-      "~이후로",
-      "둘 다",
+      "명백하게",
       "책임",
-      "접근법"
+      "또는",
+      "이점"
     ],
     "answer": "책임",
     "meaning": "책임",
@@ -409,10 +409,10 @@
     "word_id": "EN_N_0015",
     "prompt": "책임",
     "choices": [
+      "scale",
       "responsibility",
-      "unstable",
-      "twice",
-      "hardly"
+      "access",
+      "achieve"
     ],
     "answer": "responsibility",
     "meaning": "책임",
@@ -423,10 +423,10 @@
     "word_id": "EN_N_0016",
     "prompt": "opportunity",
     "choices": [
-      "관련된",
+      "논쟁",
       "기회",
-      "의지하다",
-      "무제한의"
+      "매우",
+      "자원"
     ],
     "answer": "기회",
     "meaning": "기회",
@@ -437,10 +437,10 @@
     "word_id": "EN_N_0016",
     "prompt": "기회",
     "choices": [
-      "analyze",
-      "particularly",
+      "especially",
       "opportunity",
-      "resource"
+      "develop",
+      "that"
     ],
     "answer": "opportunity",
     "meaning": "기회",
@@ -451,10 +451,10 @@
     "word_id": "EN_N_0017",
     "prompt": "challenge",
     "choices": [
-      "강조하다",
-      "주장하다",
+      "~전에",
       "도전",
-      "지지하다"
+      "모든",
+      "누구를"
     ],
     "answer": "도전",
     "meaning": "도전",
@@ -465,10 +465,10 @@
     "word_id": "EN_N_0017",
     "prompt": "도전",
     "choices": [
-      "build",
-      "rely",
+      "now",
       "challenge",
-      "general"
+      "even though",
+      "too"
     ],
     "answer": "challenge",
     "meaning": "도전",
@@ -480,9 +480,9 @@
     "prompt": "solution",
     "choices": [
       "해결책",
-      "불확실한",
-      "부분적으로",
-      "생산하다"
+      "저것들",
+      "아무것도 ~않다",
+      "모든"
     ],
     "answer": "해결책",
     "meaning": "해결책",
@@ -493,10 +493,10 @@
     "word_id": "EN_N_0018",
     "prompt": "해결책",
     "choices": [
-      "risk",
-      "form",
-      "everything",
-      "solution"
+      "solution",
+      "neither",
+      "treat",
+      "same"
     ],
     "answer": "solution",
     "meaning": "해결책",
@@ -507,10 +507,10 @@
     "word_id": "EN_N_0019",
     "prompt": "benefit",
     "choices": [
-      "이끌다",
-      "개념",
-      "비슷한",
-      "이점"
+      "이점",
+      "지역의",
+      "접근",
+      "관련된"
     ],
     "answer": "이점",
     "meaning": "이점",
@@ -521,10 +521,10 @@
     "word_id": "EN_N_0019",
     "prompt": "이점",
     "choices": [
-      "minor",
       "benefit",
-      "impossible",
-      "just"
+      "just",
+      "power",
+      "negative"
     ],
     "answer": "benefit",
     "meaning": "이점",
@@ -535,9 +535,9 @@
     "word_id": "EN_N_0020",
     "prompt": "risk",
     "choices": [
-      "매우",
-      "통제",
-      "조심스럽게",
+      "결정",
+      "사소한",
+      "세계적인",
       "위험"
     ],
     "answer": "위험",
@@ -549,10 +549,10 @@
     "word_id": "EN_N_0020",
     "prompt": "위험",
     "choices": [
-      "function",
-      "limited",
-      "seriously",
-      "risk"
+      "partly",
+      "prevent",
+      "risk",
+      "effect"
     ],
     "answer": "risk",
     "meaning": "위험",
@@ -563,10 +563,10 @@
     "word_id": "EN_N_0021",
     "prompt": "impact",
     "choices": [
-      "접근 가능한",
-      "영향",
       "불안정한",
-      "그렇지 않으면"
+      "깨닫다",
+      "영향",
+      "어디든지"
     ],
     "answer": "영향",
     "meaning": "영향",
@@ -577,10 +577,10 @@
     "word_id": "EN_N_0021",
     "prompt": "영향",
     "choices": [
-      "suggest",
-      "as",
-      "offer",
-      "impact"
+      "impact",
+      "highlight",
+      "especially",
+      "analyze"
     ],
     "answer": "impact",
     "meaning": "영향",
@@ -592,9 +592,9 @@
     "prompt": "relationship",
     "choices": [
       "관계",
-      "개념",
-      "저것들",
-      "전통적인"
+      "쉽게",
+      "통제",
+      "따로"
     ],
     "answer": "관계",
     "meaning": "관계",
@@ -605,10 +605,10 @@
     "word_id": "EN_N_0022",
     "prompt": "관계",
     "choices": [
-      "everyone",
-      "both",
-      "never",
-      "relationship"
+      "system",
+      "relationship",
+      "but",
+      "process"
     ],
     "answer": "relationship",
     "meaning": "관계",
@@ -619,10 +619,10 @@
     "word_id": "EN_N_0023",
     "prompt": "communication",
     "choices": [
-      "줄이다",
-      "의사소통",
-      "그녀 자신",
-      "~할 때마다"
+      "안정적인",
+      "같은",
+      "거의 없는 (가산)",
+      "의사소통"
     ],
     "answer": "의사소통",
     "meaning": "의사소통",
@@ -633,10 +633,10 @@
     "word_id": "EN_N_0023",
     "prompt": "의사소통",
     "choices": [
+      "attitude",
       "communication",
-      "each",
-      "rather",
-      "hardly"
+      "minor",
+      "indirectly"
     ],
     "answer": "communication",
     "meaning": "의사소통",
@@ -647,10 +647,10 @@
     "word_id": "EN_N_0024",
     "prompt": "decision",
     "choices": [
-      "문화의",
-      "결정",
-      "규모",
-      "하지만"
+      "접근 가능한",
+      "영향",
+      "관련된",
+      "결정"
     ],
     "answer": "결정",
     "meaning": "결정",
@@ -661,10 +661,10 @@
     "word_id": "EN_N_0024",
     "prompt": "결정",
     "choices": [
-      "impossible",
-      "role",
-      "much",
-      "decision"
+      "resource",
+      "slow",
+      "decision",
+      "certain"
     ],
     "answer": "decision",
     "meaning": "결정",
@@ -675,9 +675,9 @@
     "word_id": "EN_N_0025",
     "prompt": "choice",
     "choices": [
-      "가능한",
-      "개인",
-      "지지하다",
+      "원인",
+      "저기",
+      "논쟁",
       "선택"
     ],
     "answer": "선택",
@@ -689,10 +689,10 @@
     "word_id": "EN_N_0025",
     "prompt": "선택",
     "choices": [
-      "always",
-      "require",
-      "choice",
-      "obviously"
+      "though",
+      "support",
+      "that",
+      "choice"
     ],
     "answer": "choice",
     "meaning": "선택",
@@ -703,10 +703,10 @@
     "word_id": "EN_N_0026",
     "prompt": "behavior",
     "choices": [
-      "연결하다",
-      "제한된",
-      "행동",
-      "성취하다"
+      "~전에",
+      "거의 없는 (불가산)",
+      "곧",
+      "행동"
     ],
     "answer": "행동",
     "meaning": "행동",
@@ -717,10 +717,10 @@
     "word_id": "EN_N_0026",
     "prompt": "행동",
     "choices": [
+      "environmental",
       "behavior",
-      "significant",
-      "argument",
-      "deal"
+      "everywhere",
+      "nothing"
     ],
     "answer": "behavior",
     "meaning": "행동",
@@ -731,10 +731,10 @@
     "word_id": "EN_N_0027",
     "prompt": "attitude",
     "choices": [
+      "범위",
+      "일반적인",
       "태도",
-      "지금",
-      "불확실한",
-      "반응하다"
+      "둘 다 ~아닌"
     ],
     "answer": "태도",
     "meaning": "태도",
@@ -745,10 +745,10 @@
     "word_id": "EN_N_0027",
     "prompt": "태도",
     "choices": [
-      "those",
       "attitude",
-      "although",
-      "clearly"
+      "useful",
+      "improve",
+      "method"
     ],
     "answer": "attitude",
     "meaning": "태도",
@@ -759,10 +759,10 @@
     "word_id": "EN_N_0028",
     "prompt": "value",
     "choices": [
-      "~하지 않는 한",
-      "가치",
-      "인구",
-      "쉬운"
+      "긍정적인",
+      "가능성이 낮은",
+      "거의 ~않다",
+      "가치"
     ],
     "answer": "가치",
     "meaning": "가치",
@@ -773,10 +773,10 @@
     "word_id": "EN_N_0028",
     "prompt": "가치",
     "choices": [
-      "focus",
-      "reduce",
+      "that",
       "value",
-      "minor"
+      "then",
+      "as"
     ],
     "answer": "value",
     "meaning": "가치",
@@ -787,10 +787,10 @@
     "word_id": "EN_N_0029",
     "prompt": "culture",
     "choices": [
+      "적절한",
       "문화",
-      "수반하다",
-      "그들 자신",
-      "복잡한"
+      "드물게",
+      "기능"
     ],
     "answer": "문화",
     "meaning": "문화",
@@ -802,9 +802,9 @@
     "prompt": "문화",
     "choices": [
       "culture",
-      "evidence",
-      "mostly",
-      "often"
+      "slow",
+      "generally",
+      "realize"
     ],
     "answer": "culture",
     "meaning": "문화",
@@ -815,9 +815,9 @@
     "word_id": "EN_N_0030",
     "prompt": "society",
     "choices": [
-      "결코 ~않다",
-      "형성하다",
-      "분석",
+      "불안정한",
+      "영향력",
+      "불가능한",
       "사회"
     ],
     "answer": "사회",
@@ -829,9 +829,9 @@
     "word_id": "EN_N_0030",
     "prompt": "사회",
     "choices": [
-      "generation",
+      "directly",
+      "economic",
       "society",
-      "whom",
       "community"
     ],
     "answer": "society",
@@ -843,10 +843,10 @@
     "word_id": "EN_N_0031",
     "prompt": "concept",
     "choices": [
-      "의지하다",
       "개념",
-      "결과",
-      "누군가"
+      "아직",
+      "유용한",
+      "거의 없는 (가산)"
     ],
     "answer": "개념",
     "meaning": "개념",
@@ -857,10 +857,10 @@
     "word_id": "EN_N_0031",
     "prompt": "개념",
     "choices": [
-      "before",
-      "stable",
+      "depend",
+      "create",
       "concept",
-      "difficult"
+      "almost"
     ],
     "answer": "concept",
     "meaning": "개념",
@@ -871,10 +871,10 @@
     "word_id": "EN_N_0032",
     "prompt": "principle",
     "choices": [
-      "누군가",
+      "부정적인",
+      "영향",
       "원칙",
-      "비교하다",
-      "인구"
+      "어디든지"
     ],
     "answer": "원칙",
     "meaning": "원칙",
@@ -885,10 +885,10 @@
     "word_id": "EN_N_0032",
     "prompt": "원칙",
     "choices": [
-      "directly",
-      "distribution",
       "principle",
-      "debate"
+      "treat",
+      "still",
+      "regard"
     ],
     "answer": "principle",
     "meaning": "원칙",
@@ -899,10 +899,10 @@
     "word_id": "EN_N_0033",
     "prompt": "standard",
     "choices": [
-      "전통적인",
-      "복잡한",
-      "기준",
-      "경향"
+      "깨닫다",
+      "영구적인",
+      "무엇",
+      "기준"
     ],
     "answer": "기준",
     "meaning": "기준",
@@ -913,10 +913,10 @@
     "word_id": "EN_N_0033",
     "prompt": "기준",
     "choices": [
-      "communication",
-      "and",
-      "general",
-      "standard"
+      "modern",
+      "standard",
+      "method",
+      "affect"
     ],
     "answer": "standard",
     "meaning": "기준",
@@ -927,10 +927,10 @@
     "word_id": "EN_N_0034",
     "prompt": "trend",
     "choices": [
-      "경향",
-      "심각하게",
-      "거의 ~않다",
-      "일부"
+      "기능",
+      "~처럼",
+      "필수적인",
+      "경향"
     ],
     "answer": "경향",
     "meaning": "경향",
@@ -941,10 +941,10 @@
     "word_id": "EN_N_0034",
     "prompt": "경향",
     "choices": [
+      "unstable",
+      "quickly",
       "trend",
-      "slightly",
-      "whose",
-      "although"
+      "who"
     ],
     "answer": "trend",
     "meaning": "경향",
@@ -956,9 +956,9 @@
     "prompt": "issue",
     "choices": [
       "문제",
-      "선택",
-      "깨닫다",
-      "~후에"
+      "특히",
+      "약간",
+      "그것 자체"
     ],
     "answer": "문제",
     "meaning": "문제",
@@ -969,10 +969,10 @@
     "word_id": "EN_N_0035",
     "prompt": "문제",
     "choices": [
-      "some",
-      "carefully",
+      "social",
+      "environmental",
       "issue",
-      "form"
+      "stable"
     ],
     "answer": "issue",
     "meaning": "문제",
@@ -983,10 +983,10 @@
     "word_id": "EN_N_0036",
     "prompt": "debate",
     "choices": [
-      "그 자신",
+      "누구",
+      "다른",
       "논쟁",
-      "아무도 ~않다",
-      "통제"
+      "각각"
     ],
     "answer": "논쟁",
     "meaning": "논쟁",
@@ -997,10 +997,10 @@
     "word_id": "EN_N_0036",
     "prompt": "논쟁",
     "choices": [
-      "available",
-      "necessary",
       "debate",
-      "offer"
+      "quickly",
+      "few",
+      "understand"
     ],
     "answer": "debate",
     "meaning": "논쟁",
@@ -1011,10 +1011,10 @@
     "word_id": "EN_N_0037",
     "prompt": "argument",
     "choices": [
+      "사회적인",
+      "많은",
       "주장",
-      "막다",
-      "이론",
-      "실패하다"
+      "창조하다"
     ],
     "answer": "주장",
     "meaning": "주장",
@@ -1025,10 +1025,10 @@
     "word_id": "EN_N_0037",
     "prompt": "주장",
     "choices": [
-      "common",
-      "cause",
-      "because",
-      "argument"
+      "culture",
+      "consider",
+      "argument",
+      "anything"
     ],
     "answer": "argument",
     "meaning": "주장",
@@ -1039,10 +1039,10 @@
     "word_id": "EN_N_0038",
     "prompt": "claim",
     "choices": [
-      "주장",
-      "많은",
-      "형성하다",
-      "분석하다"
+      "대조하다",
+      "인식하다",
+      "저것들",
+      "주장"
     ],
     "answer": "주장",
     "meaning": "주장",
@@ -1053,10 +1053,10 @@
     "word_id": "EN_N_0038",
     "prompt": "주장",
     "choices": [
+      "change",
+      "mainly",
       "claim",
-      "harmful",
-      "permanent",
-      "difficult"
+      "emphasize"
     ],
     "answer": "claim",
     "meaning": "주장",
@@ -1067,9 +1067,9 @@
     "word_id": "EN_N_0039",
     "prompt": "evidence",
     "choices": [
-      "오직",
-      "어떤 것",
-      "이미",
+      "비록 ~일지라도",
+      "맥락",
+      "무엇",
       "증거"
     ],
     "answer": "증거",
@@ -1081,10 +1081,10 @@
     "word_id": "EN_N_0039",
     "prompt": "증거",
     "choices": [
+      "mainly",
       "evidence",
-      "contrast",
-      "though",
-      "prevent"
+      "social",
+      "now"
     ],
     "answer": "evidence",
     "meaning": "증거",
@@ -1095,10 +1095,10 @@
     "word_id": "EN_N_0040",
     "prompt": "context",
     "choices": [
-      "효율적인",
+      "천천히",
+      "둘 다 ~아닌",
       "맥락",
-      "영향을 주다",
-      "이해하다"
+      "해석하다"
     ],
     "answer": "맥락",
     "meaning": "맥락",
@@ -1110,9 +1110,9 @@
     "prompt": "맥락",
     "choices": [
       "context",
-      "argue",
-      "completely",
-      "offer"
+      "complex",
+      "scale",
+      "unless"
     ],
     "answer": "context",
     "meaning": "맥락",
@@ -1123,10 +1123,10 @@
     "word_id": "EN_N_0041",
     "prompt": "structure",
     "choices": [
-      "적응하다",
-      "강조하다",
+      "생산하다",
       "구조",
-      "~보다"
+      "야기하다",
+      "가정하다"
     ],
     "answer": "구조",
     "meaning": "구조",
@@ -1137,9 +1137,9 @@
     "word_id": "EN_N_0041",
     "prompt": "구조",
     "choices": [
-      "quickly",
-      "rapid",
-      "seriously",
+      "argument",
+      "evidence",
+      "system",
       "structure"
     ],
     "answer": "structure",
@@ -1151,10 +1151,10 @@
     "word_id": "EN_N_0042",
     "prompt": "system",
     "choices": [
-      "효율적인",
-      "반면에",
       "체계",
-      "실패하다"
+      "주요한",
+      "사실은",
+      "확실한"
     ],
     "answer": "체계",
     "meaning": "체계",
@@ -1166,9 +1166,9 @@
     "prompt": "체계",
     "choices": [
       "system",
-      "allow",
-      "various",
-      "impossible"
+      "difficult",
+      "interpret",
+      "rapid"
     ],
     "answer": "system",
     "meaning": "체계",
@@ -1179,10 +1179,10 @@
     "word_id": "EN_N_0043",
     "prompt": "function",
     "choices": [
-      "수반하다",
-      "모든",
-      "관리하다",
-      "기능"
+      "기능",
+      "기본적으로",
+      "야기하다",
+      "이점"
     ],
     "answer": "기능",
     "meaning": "기능",
@@ -1193,10 +1193,10 @@
     "word_id": "EN_N_0043",
     "prompt": "기능",
     "choices": [
-      "someone",
-      "culture",
-      "principle",
-      "function"
+      "function",
+      "issue",
+      "react",
+      "analysis"
     ],
     "answer": "function",
     "meaning": "기능",
@@ -1207,10 +1207,10 @@
     "word_id": "EN_N_0044",
     "prompt": "resource",
     "choices": [
-      "어디든지",
-      "자원",
-      "모두",
-      "정의하다"
+      "거의 없는 (불가산)",
+      "어딘가에",
+      "접근법",
+      "자원"
     ],
     "answer": "자원",
     "meaning": "자원",
@@ -1221,10 +1221,10 @@
     "word_id": "EN_N_0044",
     "prompt": "자원",
     "choices": [
-      "constant",
-      "more",
-      "resource",
-      "decision"
+      "always",
+      "sometimes",
+      "react",
+      "resource"
     ],
     "answer": "resource",
     "meaning": "자원",
@@ -1235,10 +1235,10 @@
     "word_id": "EN_N_0045",
     "prompt": "environment",
     "choices": [
-      "환경",
-      "하지만",
-      "줄이다",
-      "여전히"
+      "우리 자신들",
+      "형성하다",
+      "환경의",
+      "환경"
     ],
     "answer": "환경",
     "meaning": "환경",
@@ -1249,10 +1249,10 @@
     "word_id": "EN_N_0045",
     "prompt": "환경",
     "choices": [
-      "little",
-      "twice",
-      "quite",
-      "environment"
+      "slightly",
+      "environment",
+      "responsibility",
+      "compare"
     ],
     "answer": "environment",
     "meaning": "환경",
@@ -1263,10 +1263,10 @@
     "word_id": "EN_N_0046",
     "prompt": "population",
     "choices": [
-      "~처럼",
+      "불확실한",
       "인구",
-      "곧",
-      "천천히"
+      "자주",
+      "포함하다"
     ],
     "answer": "인구",
     "meaning": "인구",
@@ -1277,10 +1277,10 @@
     "word_id": "EN_N_0046",
     "prompt": "인구",
     "choices": [
-      "important",
-      "behavior",
-      "hardly",
-      "population"
+      "partly",
+      "population",
+      "challenge",
+      "everywhere"
     ],
     "answer": "population",
     "meaning": "인구",
@@ -1292,9 +1292,9 @@
     "prompt": "generation",
     "choices": [
       "세대",
-      "거의",
-      "영향",
-      "한 번"
+      "형성하다",
+      "다양한",
+      "긍정적인"
     ],
     "answer": "세대",
     "meaning": "세대",
@@ -1305,10 +1305,10 @@
     "word_id": "EN_N_0047",
     "prompt": "세대",
     "choices": [
-      "more",
-      "all",
       "generation",
-      "define"
+      "too",
+      "slightly",
+      "easy"
     ],
     "answer": "generation",
     "meaning": "세대",
@@ -1319,10 +1319,10 @@
     "word_id": "EN_N_0048",
     "prompt": "individual",
     "choices": [
-      "어려운",
+      "도전",
+      "가치",
       "개인",
-      "완전히",
-      "깨닫다"
+      "실패하다"
     ],
     "answer": "개인",
     "meaning": "개인",
@@ -1333,10 +1333,10 @@
     "word_id": "EN_N_0048",
     "prompt": "개인",
     "choices": [
-      "whenever",
-      "research",
       "individual",
-      "policy"
+      "contrast",
+      "necessary",
+      "context"
     ],
     "answer": "individual",
     "meaning": "개인",
@@ -1347,10 +1347,10 @@
     "word_id": "EN_N_0049",
     "prompt": "community",
     "choices": [
-      "원인",
+      "개념",
+      "개인의",
       "공동체",
-      "그것 자체",
-      "아직"
+      "여기다"
     ],
     "answer": "공동체",
     "meaning": "공동체",
@@ -1361,10 +1361,10 @@
     "word_id": "EN_N_0049",
     "prompt": "공동체",
     "choices": [
+      "range",
       "community",
-      "power",
-      "standard",
-      "recognize"
+      "responsibility",
+      "efficient"
     ],
     "answer": "community",
     "meaning": "공동체",
@@ -1375,10 +1375,10 @@
     "word_id": "EN_N_0050",
     "prompt": "authority",
     "choices": [
-      "이것들",
-      "영향",
+      "쉬운",
+      "수반하다",
       "권위",
-      "비록 ~일지라도"
+      "~이후로"
     ],
     "answer": "권위",
     "meaning": "권위",
@@ -1390,9 +1390,9 @@
     "prompt": "권위",
     "choices": [
       "authority",
-      "until",
-      "form",
-      "argument"
+      "twice",
+      "recent",
+      "unlikely"
     ],
     "answer": "authority",
     "meaning": "권위",
@@ -1403,10 +1403,10 @@
     "word_id": "EN_N_0051",
     "prompt": "power",
     "choices": [
-      "간접적으로",
+      "환경",
+      "보통",
       "힘",
-      "부분적으로",
-      "다시"
+      "논쟁"
     ],
     "answer": "힘",
     "meaning": "힘",
@@ -1417,10 +1417,10 @@
     "word_id": "EN_N_0051",
     "prompt": "힘",
     "choices": [
-      "argue",
-      "rarely",
-      "power",
-      "there"
+      "again",
+      "limited",
+      "regard",
+      "power"
     ],
     "answer": "power",
     "meaning": "힘",
@@ -1431,10 +1431,10 @@
     "word_id": "EN_N_0052",
     "prompt": "influence",
     "choices": [
-      "선택",
-      "여전히",
-      "빠르게",
-      "영향력"
+      "영향력",
+      "깨닫다",
+      "도움이 되는",
+      "해로운"
     ],
     "answer": "영향력",
     "meaning": "영향력",
@@ -1445,10 +1445,10 @@
     "word_id": "EN_N_0052",
     "prompt": "영향력",
     "choices": [
-      "contain",
       "influence",
-      "likely",
-      "understand"
+      "resource",
+      "adjust",
+      "general"
     ],
     "answer": "influence",
     "meaning": "영향력",
@@ -1459,10 +1459,10 @@
     "word_id": "EN_N_0053",
     "prompt": "access",
     "choices": [
-      "접근",
-      "사실은",
+      "고려하다",
+      "도전",
       "대신에",
-      "빠르게"
+      "접근"
     ],
     "answer": "접근",
     "meaning": "접근",
@@ -1473,10 +1473,10 @@
     "word_id": "EN_N_0053",
     "prompt": "접근",
     "choices": [
-      "rarely",
-      "once",
-      "than",
-      "access"
+      "access",
+      "even",
+      "anyone",
+      "produce"
     ],
     "answer": "access",
     "meaning": "접근",
@@ -1487,10 +1487,10 @@
     "word_id": "EN_N_0054",
     "prompt": "control",
     "choices": [
-      "안정적인",
-      "그녀 자신",
-      "그것 자체",
-      "통제"
+      "방법",
+      "변화시키다",
+      "통제",
+      "저기"
     ],
     "answer": "통제",
     "meaning": "통제",
@@ -1502,9 +1502,9 @@
     "prompt": "통제",
     "choices": [
       "control",
-      "unstable",
-      "obvious",
-      "realize"
+      "adjust",
+      "constant",
+      "unlikely"
     ],
     "answer": "control",
     "meaning": "통제",
@@ -1515,10 +1515,10 @@
     "word_id": "EN_N_0055",
     "prompt": "limit",
     "choices": [
-      "체계",
-      "한계",
-      "각각",
-      "규모"
+      "주장",
+      "그래서",
+      "강조하다",
+      "한계"
     ],
     "answer": "한계",
     "meaning": "한계",
@@ -1529,10 +1529,10 @@
     "word_id": "EN_N_0055",
     "prompt": "한계",
     "choices": [
-      "behavior",
+      "just",
       "limit",
-      "as",
-      "carefully"
+      "realize",
+      "most"
     ],
     "answer": "limit",
     "meaning": "한계",
@@ -1543,10 +1543,10 @@
     "word_id": "EN_N_0056",
     "prompt": "range",
     "choices": [
-      "접근 가능한",
-      "야기하다",
-      "많은",
-      "범위"
+      "어딘가에",
+      "문화의",
+      "범위",
+      "왜냐하면"
     ],
     "answer": "범위",
     "meaning": "범위",
@@ -1557,10 +1557,10 @@
     "word_id": "EN_N_0056",
     "prompt": "범위",
     "choices": [
-      "if",
-      "some",
-      "include",
-      "range"
+      "temporary",
+      "range",
+      "scale",
+      "describe"
     ],
     "answer": "range",
     "meaning": "범위",
@@ -1571,10 +1571,10 @@
     "word_id": "EN_N_0057",
     "prompt": "scale",
     "choices": [
-      "제공하다",
       "규모",
-      "효과적인",
-      "누구의"
+      "어려운",
+      "도움이 되는",
+      "소득"
     ],
     "answer": "규모",
     "meaning": "규모",
@@ -1585,10 +1585,10 @@
     "word_id": "EN_N_0057",
     "prompt": "규모",
     "choices": [
-      "scale",
-      "minor",
-      "structure",
-      "compare"
+      "easy",
+      "critical",
+      "after",
+      "scale"
     ],
     "answer": "scale",
     "meaning": "규모",
@@ -1599,10 +1599,10 @@
     "word_id": "EN_N_0058",
     "prompt": "distribution",
     "choices": [
-      "하지만",
-      "그때",
       "분배",
-      "인구"
+      "책임",
+      "변화시키다",
+      "거의 ~않다"
     ],
     "answer": "분배",
     "meaning": "분배",
@@ -1613,10 +1613,10 @@
     "word_id": "EN_N_0058",
     "prompt": "분배",
     "choices": [
-      "everywhere",
-      "all",
-      "here",
-      "distribution"
+      "describe",
+      "distribution",
+      "slow",
+      "again"
     ],
     "answer": "distribution",
     "meaning": "분배",
@@ -1627,10 +1627,10 @@
     "word_id": "EN_N_0059",
     "prompt": "income",
     "choices": [
-      "영향을 미치다",
+      "필수적인",
+      "함께",
       "소득",
-      "가치",
-      "가능성이 높은"
+      "영향력"
     ],
     "answer": "소득",
     "meaning": "소득",
@@ -1641,10 +1641,10 @@
     "word_id": "EN_N_0059",
     "prompt": "소득",
     "choices": [
+      "process",
+      "produce",
       "income",
-      "similar",
-      "build",
-      "together"
+      "factor"
     ],
     "answer": "income",
     "meaning": "소득",
@@ -1655,10 +1655,10 @@
     "word_id": "EN_N_0060",
     "prompt": "wealth",
     "choices": [
-      "이해하다",
-      "무언가",
-      "관계",
-      "부"
+      "효율적인",
+      "주장하다",
+      "부",
+      "결과"
     ],
     "answer": "부",
     "meaning": "부",
@@ -1669,10 +1669,10 @@
     "word_id": "EN_N_0060",
     "prompt": "부",
     "choices": [
-      "whereas",
+      "instead",
       "wealth",
-      "general",
-      "always"
+      "offer",
+      "negative"
     ],
     "answer": "wealth",
     "meaning": "부",
@@ -1683,10 +1683,10 @@
     "word_id": "EN_V_0001",
     "prompt": "analyze",
     "choices": [
-      "어디에나",
-      "통제",
+      "저것들",
+      "따로",
       "분석하다",
-      "빠른"
+      "개인"
     ],
     "answer": "분석하다",
     "meaning": "분석하다",
@@ -1697,10 +1697,10 @@
     "word_id": "EN_V_0001",
     "prompt": "분석하다",
     "choices": [
-      "but",
+      "context",
       "analyze",
-      "impossible",
-      "oppose"
+      "value",
+      "interpret"
     ],
     "answer": "analyze",
     "meaning": "분석하다",
@@ -1711,10 +1711,10 @@
     "word_id": "EN_V_0002",
     "prompt": "assume",
     "choices": [
-      "야기하다",
-      "여기다",
+      "행동",
       "가정하다",
-      "복잡한"
+      "그들 자신",
+      "문화의"
     ],
     "answer": "가정하다",
     "meaning": "가정하다",
@@ -1725,9 +1725,9 @@
     "word_id": "EN_V_0002",
     "prompt": "가정하다",
     "choices": [
-      "then",
-      "quite",
-      "offer",
+      "all",
+      "difficult",
+      "unlimited",
       "assume"
     ],
     "answer": "assume",
@@ -1739,10 +1739,10 @@
     "word_id": "EN_V_0003",
     "prompt": "suggest",
     "choices": [
-      "기회",
+      "인구",
+      "~후에",
       "제안하다",
-      "역할",
-      "태도"
+      "그렇지 않으면"
     ],
     "answer": "제안하다",
     "meaning": "제안하다",
@@ -1753,10 +1753,10 @@
     "word_id": "EN_V_0003",
     "prompt": "제안하다",
     "choices": [
-      "sometimes",
-      "emphasize",
-      "clearly",
-      "suggest"
+      "stable",
+      "suggest",
+      "even",
+      "whom"
     ],
     "answer": "suggest",
     "meaning": "제안하다",
@@ -1767,9 +1767,9 @@
     "word_id": "EN_V_0004",
     "prompt": "argue",
     "choices": [
-      "결정",
-      "의존하다",
-      "환경의",
+      "특히",
+      "단지",
+      "체계",
       "주장하다"
     ],
     "answer": "주장하다",
@@ -1781,10 +1781,10 @@
     "word_id": "EN_V_0004",
     "prompt": "주장하다",
     "choices": [
-      "limit",
-      "much",
       "argue",
-      "what"
+      "too",
+      "sometimes",
+      "or"
     ],
     "answer": "argue",
     "meaning": "주장하다",
@@ -1795,9 +1795,9 @@
     "word_id": "EN_V_0005",
     "prompt": "claim",
     "choices": [
-      "우리 자신들",
-      "누구든지",
-      "자주",
+      "선택",
+      "해결책",
+      "주요한",
       "주장하다"
     ],
     "answer": "주장하다",
@@ -1809,10 +1809,10 @@
     "word_id": "EN_V_0005",
     "prompt": "주장하다",
     "choices": [
-      "significant",
       "claim",
-      "issue",
-      "modern"
+      "strongly",
+      "always",
+      "slightly"
     ],
     "answer": "claim",
     "meaning": "주장하다",
@@ -1823,10 +1823,10 @@
     "word_id": "EN_V_0006",
     "prompt": "support",
     "choices": [
-      "정의하다",
-      "증거",
+      "처리하다",
       "지지하다",
-      "~처럼"
+      "원칙",
+      "결과"
     ],
     "answer": "지지하다",
     "meaning": "지지하다",
@@ -1837,10 +1837,10 @@
     "word_id": "EN_V_0006",
     "prompt": "지지하다",
     "choices": [
+      "unstable",
+      "behavior",
       "support",
-      "evidence",
-      "concept",
-      "same"
+      "social"
     ],
     "answer": "support",
     "meaning": "지지하다",
@@ -1851,10 +1851,10 @@
     "word_id": "EN_V_0007",
     "prompt": "oppose",
     "choices": [
-      "불확실한",
-      "막다",
-      "저것",
-      "반대하다"
+      "필요한",
+      "쉬운",
+      "반대하다",
+      "어려운"
     ],
     "answer": "반대하다",
     "meaning": "반대하다",
@@ -1865,10 +1865,10 @@
     "word_id": "EN_V_0007",
     "prompt": "반대하다",
     "choices": [
-      "form",
-      "itself",
+      "anyone",
       "oppose",
-      "completely"
+      "this",
+      "yourself"
     ],
     "answer": "oppose",
     "meaning": "반대하다",
@@ -1879,10 +1879,10 @@
     "word_id": "EN_V_0008",
     "prompt": "improve",
     "choices": [
-      "개선하다",
-      "영향을 주다",
-      "명백하게",
-      "완전히"
+      "변화시키다",
+      "두 번",
+      "기회",
+      "개선하다"
     ],
     "answer": "개선하다",
     "meaning": "개선하다",
@@ -1893,10 +1893,10 @@
     "word_id": "EN_V_0008",
     "prompt": "개선하다",
     "choices": [
-      "connect",
+      "approach",
+      "local",
       "improve",
-      "distribution",
-      "temporary"
+      "everything"
     ],
     "answer": "improve",
     "meaning": "개선하다",
@@ -1907,10 +1907,10 @@
     "word_id": "EN_V_0009",
     "prompt": "reduce",
     "choices": [
-      "완전히",
-      "그것",
-      "줄이다",
-      "나 자신"
+      "태도",
+      "지금",
+      "다른",
+      "줄이다"
     ],
     "answer": "줄이다",
     "meaning": "줄이다",
@@ -1922,9 +1922,9 @@
     "prompt": "줄이다",
     "choices": [
       "reduce",
-      "this",
-      "generally",
-      "essential"
+      "regard",
+      "suitable",
+      "which"
     ],
     "answer": "reduce",
     "meaning": "줄이다",
@@ -1935,10 +1935,10 @@
     "word_id": "EN_V_0010",
     "prompt": "increase",
     "choices": [
+      "대부분",
       "증가하다",
-      "다양한",
-      "생산하다",
-      "변화시키다"
+      "실패하다",
+      "결정"
     ],
     "answer": "증가하다",
     "meaning": "증가하다",
@@ -1949,10 +1949,10 @@
     "word_id": "EN_V_0010",
     "prompt": "증가하다",
     "choices": [
-      "herself",
-      "obviously",
+      "soon",
       "increase",
-      "contain"
+      "role",
+      "separately"
     ],
     "answer": "increase",
     "meaning": "증가하다",
@@ -1963,10 +1963,10 @@
     "word_id": "EN_V_0011",
     "prompt": "affect",
     "choices": [
-      "한계",
-      "주로",
-      "영향을 미치다",
-      "중대한"
+      "줄이다",
+      "완전히",
+      "선택",
+      "영향을 미치다"
     ],
     "answer": "영향을 미치다",
     "meaning": "영향을 미치다",
@@ -1977,10 +1977,10 @@
     "word_id": "EN_V_0011",
     "prompt": "영향을 미치다",
     "choices": [
+      "whom",
       "affect",
-      "major",
-      "limit",
-      "influence"
+      "negative",
+      "which"
     ],
     "answer": "affect",
     "meaning": "영향을 미치다",
@@ -1992,9 +1992,9 @@
     "prompt": "influence",
     "choices": [
       "영향을 주다",
-      "어디에나",
-      "저것들",
-      "누구의"
+      "인식하다",
+      "이용 가능한",
+      "특히"
     ],
     "answer": "영향을 주다",
     "meaning": "영향을 주다",
@@ -2006,9 +2006,9 @@
     "prompt": "영향을 주다",
     "choices": [
       "influence",
-      "cause",
-      "no one",
-      "when"
+      "context",
+      "positive",
+      "now"
     ],
     "answer": "influence",
     "meaning": "영향을 주다",
@@ -2019,10 +2019,10 @@
     "word_id": "EN_V_0013",
     "prompt": "result",
     "choices": [
-      "누군가",
-      "전통적인",
-      "해결책",
-      "결과를 낳다"
+      "둘 다 ~아닌",
+      "결과를 낳다",
+      "접근법",
+      "세계적인"
     ],
     "answer": "결과를 낳다",
     "meaning": "결과를 낳다",
@@ -2033,10 +2033,10 @@
     "word_id": "EN_V_0013",
     "prompt": "결과를 낳다",
     "choices": [
-      "decision",
-      "result",
-      "mainly",
-      "helpful"
+      "change",
+      "lead",
+      "never",
+      "result"
     ],
     "answer": "result",
     "meaning": "결과를 낳다",
@@ -2047,10 +2047,10 @@
     "word_id": "EN_V_0014",
     "prompt": "lead",
     "choices": [
-      "형성하다",
       "이끌다",
-      "분명히",
-      "일부"
+      "저것들",
+      "따로",
+      "일반적인"
     ],
     "answer": "이끌다",
     "meaning": "이끌다",
@@ -2061,10 +2061,10 @@
     "word_id": "EN_V_0014",
     "prompt": "이끌다",
     "choices": [
-      "allow",
-      "develop",
-      "soon",
-      "lead"
+      "harmful",
+      "mostly",
+      "lead",
+      "everyone"
     ],
     "answer": "lead",
     "meaning": "이끌다",
@@ -2075,10 +2075,10 @@
     "word_id": "EN_V_0015",
     "prompt": "cause",
     "choices": [
-      "느린",
+      "달성하다",
+      "경향",
       "야기하다",
-      "환경의",
-      "처리하다"
+      "문화의"
     ],
     "answer": "야기하다",
     "meaning": "야기하다",
@@ -2090,9 +2090,9 @@
     "prompt": "야기하다",
     "choices": [
       "cause",
-      "too",
-      "essential",
-      "realize"
+      "solution",
+      "hardly",
+      "risk"
     ],
     "answer": "cause",
     "meaning": "야기하다",
@@ -2104,9 +2104,9 @@
     "prompt": "prevent",
     "choices": [
       "막다",
-      "다시",
-      "영향을 미치다",
-      "변화시키다"
+      "모든 것",
+      "지금",
+      "해결책"
     ],
     "answer": "막다",
     "meaning": "막다",
@@ -2117,10 +2117,10 @@
     "word_id": "EN_V_0016",
     "prompt": "막다",
     "choices": [
-      "actually",
-      "contrast",
+      "effective",
       "prevent",
-      "rather"
+      "never",
+      "form"
     ],
     "answer": "prevent",
     "meaning": "막다",
@@ -2131,10 +2131,10 @@
     "word_id": "EN_V_0017",
     "prompt": "allow",
     "choices": [
-      "허용하다",
-      "관련시키다",
-      "~이후로",
-      "생산하다"
+      "드물게",
+      "세대",
+      "누구든지",
+      "허용하다"
     ],
     "answer": "허용하다",
     "meaning": "허용하다",
@@ -2145,10 +2145,10 @@
     "word_id": "EN_V_0017",
     "prompt": "허용하다",
     "choices": [
+      "suitable",
+      "approach",
       "allow",
-      "uncertain",
-      "important",
-      "while"
+      "indirectly"
     ],
     "answer": "allow",
     "meaning": "허용하다",
@@ -2160,9 +2160,9 @@
     "prompt": "require",
     "choices": [
       "요구하다",
-      "불확실한",
+      "저기",
       "천천히",
-      "문제"
+      "집중하다"
     ],
     "answer": "요구하다",
     "meaning": "요구하다",
@@ -2173,10 +2173,10 @@
     "word_id": "EN_V_0018",
     "prompt": "요구하다",
     "choices": [
-      "improve",
+      "however",
       "require",
-      "impact",
-      "risk"
+      "sometimes",
+      "suggest"
     ],
     "answer": "require",
     "meaning": "요구하다",
@@ -2187,10 +2187,10 @@
     "word_id": "EN_V_0019",
     "prompt": "provide",
     "choices": [
-      "같은",
       "제공하다",
-      "어디든지",
-      "반면에"
+      "심각하게",
+      "가능성이 높은",
+      "필수적인"
     ],
     "answer": "제공하다",
     "meaning": "제공하다",
@@ -2201,9 +2201,9 @@
     "word_id": "EN_V_0019",
     "prompt": "제공하다",
     "choices": [
-      "rapid",
-      "improve",
-      "essential",
+      "anywhere",
+      "include",
+      "resource",
       "provide"
     ],
     "answer": "provide",
@@ -2215,10 +2215,10 @@
     "word_id": "EN_V_0020",
     "prompt": "offer",
     "choices": [
+      "공동체",
+      "원칙",
       "제공하다",
-      "지지하다",
-      "천천히",
-      "의사소통"
+      "비슷한"
     ],
     "answer": "제공하다",
     "meaning": "제공하다",
@@ -2229,10 +2229,10 @@
     "word_id": "EN_V_0020",
     "prompt": "제공하다",
     "choices": [
-      "together",
-      "seriously",
-      "myself",
-      "offer"
+      "rather",
+      "offer",
+      "accomplish",
+      "everything"
     ],
     "answer": "offer",
     "meaning": "제공하다",
@@ -2244,9 +2244,9 @@
     "prompt": "develop",
     "choices": [
       "발전시키다",
-      "분명한",
-      "또는",
-      "천천히"
+      "느린",
+      "확실한",
+      "현대의"
     ],
     "answer": "발전시키다",
     "meaning": "발전시키다",
@@ -2257,10 +2257,10 @@
     "word_id": "EN_V_0021",
     "prompt": "발전시키다",
     "choices": [
-      "himself",
+      "strongly",
       "develop",
-      "suitable",
-      "than"
+      "process",
+      "trend"
     ],
     "answer": "develop",
     "meaning": "발전시키다",
@@ -2271,10 +2271,10 @@
     "word_id": "EN_V_0022",
     "prompt": "create",
     "choices": [
-      "일부",
-      "쉬운",
       "창조하다",
-      "비교하다"
+      "같은",
+      "불안정한",
+      "일시적인"
     ],
     "answer": "창조하다",
     "meaning": "창조하다",
@@ -2285,10 +2285,10 @@
     "word_id": "EN_V_0022",
     "prompt": "창조하다",
     "choices": [
-      "attitude",
-      "create",
-      "important",
-      "there"
+      "otherwise",
+      "argue",
+      "this",
+      "create"
     ],
     "answer": "create",
     "meaning": "창조하다",
@@ -2299,10 +2299,10 @@
     "word_id": "EN_V_0023",
     "prompt": "produce",
     "choices": [
-      "누구를",
-      "적응하다",
-      "생산하다",
-      "집중하다"
+      "무언가",
+      "구조",
+      "두 번",
+      "생산하다"
     ],
     "answer": "생산하다",
     "meaning": "생산하다",
@@ -2313,10 +2313,10 @@
     "word_id": "EN_V_0023",
     "prompt": "생산하다",
     "choices": [
-      "then",
-      "temporary",
-      "produce",
-      "reduce"
+      "rather",
+      "after",
+      "although",
+      "produce"
     ],
     "answer": "produce",
     "meaning": "생산하다",
@@ -2327,10 +2327,10 @@
     "word_id": "EN_V_0024",
     "prompt": "build",
     "choices": [
-      "불안정한",
-      "많은 (불가산)",
-      "이것",
-      "건설하다"
+      "~보다",
+      "건설하다",
+      "인구",
+      "대조하다"
     ],
     "answer": "건설하다",
     "meaning": "건설하다",
@@ -2341,10 +2341,10 @@
     "word_id": "EN_V_0024",
     "prompt": "건설하다",
     "choices": [
-      "build",
-      "wealth",
-      "strongly",
-      "useful"
+      "easy",
+      "carefully",
+      "together",
+      "build"
     ],
     "answer": "build",
     "meaning": "건설하다",
@@ -2356,9 +2356,9 @@
     "prompt": "form",
     "choices": [
       "형성하다",
-      "막다",
-      "비교하다",
-      "접근법"
+      "이용 가능한",
+      "건설하다",
+      "수반하다"
     ],
     "answer": "형성하다",
     "meaning": "형성하다",
@@ -2369,10 +2369,10 @@
     "word_id": "EN_V_0025",
     "prompt": "형성하다",
     "choices": [
-      "already",
-      "form",
-      "neither",
-      "themselves"
+      "community",
+      "maintain",
+      "somewhere",
+      "form"
     ],
     "answer": "form",
     "meaning": "형성하다",
@@ -2383,9 +2383,9 @@
     "word_id": "EN_V_0026",
     "prompt": "change",
     "choices": [
-      "오직",
-      "사소한",
-      "가능성이 높은",
+      "한계",
+      "쉽게",
+      "문화",
       "변화시키다"
     ],
     "answer": "변화시키다",
@@ -2397,10 +2397,10 @@
     "word_id": "EN_V_0026",
     "prompt": "변화시키다",
     "choices": [
-      "otherwise",
-      "function",
-      "change",
-      "treat"
+      "totally",
+      "those",
+      "critical",
+      "change"
     ],
     "answer": "change",
     "meaning": "변화시키다",
@@ -2411,10 +2411,10 @@
     "word_id": "EN_V_0027",
     "prompt": "maintain",
     "choices": [
-      "환경의",
-      "어디든지",
+      "고려하다",
+      "여기다",
       "유지하다",
-      "어디에나"
+      "~할 때마다"
     ],
     "answer": "유지하다",
     "meaning": "유지하다",
@@ -2425,10 +2425,10 @@
     "word_id": "EN_V_0027",
     "prompt": "유지하다",
     "choices": [
-      "instead",
-      "maintain",
-      "analysis",
-      "adapt"
+      "too",
+      "mainly",
+      "constant",
+      "maintain"
     ],
     "answer": "maintain",
     "meaning": "유지하다",
@@ -2439,10 +2439,10 @@
     "word_id": "EN_V_0028",
     "prompt": "manage",
     "choices": [
+      "심지어",
+      "세계적인",
       "관리하다",
-      "조심스럽게",
-      "의지하다",
-      "적응하다"
+      "역할"
     ],
     "answer": "관리하다",
     "meaning": "관리하다",
@@ -2453,10 +2453,10 @@
     "word_id": "EN_V_0028",
     "prompt": "관리하다",
     "choices": [
-      "complex",
+      "effective",
       "manage",
-      "few",
-      "easily"
+      "anywhere",
+      "interpret"
     ],
     "answer": "manage",
     "meaning": "관리하다",
@@ -2467,10 +2467,10 @@
     "word_id": "EN_V_0029",
     "prompt": "handle",
     "choices": [
-      "지속적인",
-      "그들 자신",
-      "처리하다",
-      "~처럼"
+      "영향을 주다",
+      "우리 자신들",
+      "그러므로",
+      "처리하다"
     ],
     "answer": "처리하다",
     "meaning": "처리하다",
@@ -2481,10 +2481,10 @@
     "word_id": "EN_V_0029",
     "prompt": "처리하다",
     "choices": [
-      "improve",
+      "effect",
       "handle",
-      "carefully",
-      "evidence"
+      "fail",
+      "define"
     ],
     "answer": "handle",
     "meaning": "처리하다",
@@ -2496,9 +2496,9 @@
     "prompt": "deal",
     "choices": [
       "다루다",
-      "그때",
-      "줄이다",
-      "아무도 ~않다"
+      "여기다",
+      "방법",
+      "결정"
     ],
     "answer": "다루다",
     "meaning": "다루다",
@@ -2510,9 +2510,9 @@
     "prompt": "다루다",
     "choices": [
       "deal",
-      "simple",
-      "standard",
-      "whom"
+      "trend",
+      "choice",
+      "prevent"
     ],
     "answer": "deal",
     "meaning": "다루다",
@@ -2524,9 +2524,9 @@
     "prompt": "consider",
     "choices": [
       "고려하다",
-      "제한된",
-      "포함하다",
-      "간접적으로"
+      "강하게",
+      "두 번",
+      "처리하다"
     ],
     "answer": "고려하다",
     "meaning": "고려하다",
@@ -2537,10 +2537,10 @@
     "word_id": "EN_V_0031",
     "prompt": "고려하다",
     "choices": [
+      "contrast",
       "consider",
-      "if",
-      "whereas",
-      "impact"
+      "depend",
+      "those"
     ],
     "answer": "consider",
     "meaning": "고려하다",
@@ -2552,9 +2552,9 @@
     "prompt": "regard",
     "choices": [
       "여기다",
-      "야기하다",
-      "생산하다",
-      "사회적인"
+      "각각",
+      "기능",
+      "개념"
     ],
     "answer": "여기다",
     "meaning": "여기다",
@@ -2565,9 +2565,9 @@
     "word_id": "EN_V_0032",
     "prompt": "여기다",
     "choices": [
-      "if",
-      "few",
-      "specific",
+      "role",
+      "different",
+      "risk",
       "regard"
     ],
     "answer": "regard",
@@ -2579,10 +2579,10 @@
     "word_id": "EN_V_0033",
     "prompt": "treat",
     "choices": [
-      "누군가",
+      "유지하다",
       "다루다",
-      "조절하다",
-      "요구하다"
+      "영향력",
+      "그것"
     ],
     "answer": "다루다",
     "meaning": "다루다",
@@ -2593,10 +2593,10 @@
     "word_id": "EN_V_0033",
     "prompt": "다루다",
     "choices": [
+      "trend",
+      "yourself",
       "treat",
-      "respond",
-      "environmental",
-      "minor"
+      "various"
     ],
     "answer": "treat",
     "meaning": "다루다",
@@ -2607,10 +2607,10 @@
     "word_id": "EN_V_0034",
     "prompt": "describe",
     "choices": [
-      "이미",
-      "원칙",
-      "가끔",
-      "설명하다"
+      "설명하다",
+      "어딘가에",
+      "그러므로",
+      "영구적인"
     ],
     "answer": "설명하다",
     "meaning": "설명하다",
@@ -2621,10 +2621,10 @@
     "word_id": "EN_V_0034",
     "prompt": "설명하다",
     "choices": [
+      "prevent",
+      "once",
       "describe",
-      "someone",
-      "function",
-      "basically"
+      "quickly"
     ],
     "answer": "describe",
     "meaning": "설명하다",
@@ -2635,10 +2635,10 @@
     "word_id": "EN_V_0035",
     "prompt": "explain",
     "choices": [
-      "의사소통",
-      "가정하다",
-      "정의하다",
-      "설명하다"
+      "연결하다",
+      "설명하다",
+      "태도",
+      "~할 때마다"
     ],
     "answer": "설명하다",
     "meaning": "설명하다",
@@ -2649,10 +2649,10 @@
     "word_id": "EN_V_0035",
     "prompt": "설명하다",
     "choices": [
-      "communication",
-      "explain",
-      "himself",
-      "rely"
+      "reduce",
+      "affect",
+      "debate",
+      "explain"
     ],
     "answer": "explain",
     "meaning": "설명하다",
@@ -2663,10 +2663,10 @@
     "word_id": "EN_V_0036",
     "prompt": "define",
     "choices": [
-      "다시",
-      "규모",
-      "아무것도 ~않다",
-      "정의하다"
+      "효과적인",
+      "집중하다",
+      "정의하다",
+      "도전"
     ],
     "answer": "정의하다",
     "meaning": "정의하다",
@@ -2677,10 +2677,10 @@
     "word_id": "EN_V_0036",
     "prompt": "정의하다",
     "choices": [
-      "yet",
+      "adapt",
+      "slightly",
       "define",
-      "trend",
-      "some"
+      "policy"
     ],
     "answer": "define",
     "meaning": "정의하다",
@@ -2691,10 +2691,10 @@
     "word_id": "EN_V_0037",
     "prompt": "compare",
     "choices": [
-      "직접적으로",
-      "지지하다",
+      "그러한",
       "비교하다",
-      "권위"
+      "많은",
+      "증가하다"
     ],
     "answer": "비교하다",
     "meaning": "비교하다",
@@ -2705,10 +2705,10 @@
     "word_id": "EN_V_0037",
     "prompt": "비교하다",
     "choices": [
-      "theory",
-      "traditional",
       "compare",
-      "whereas"
+      "allow",
+      "behavior",
+      "completely"
     ],
     "answer": "compare",
     "meaning": "비교하다",
@@ -2719,10 +2719,10 @@
     "word_id": "EN_V_0038",
     "prompt": "contrast",
     "choices": [
+      "증거",
+      "대신에",
       "대조하다",
-      "정책",
-      "~처럼",
-      "저것"
+      "제안하다"
     ],
     "answer": "대조하다",
     "meaning": "대조하다",
@@ -2733,9 +2733,9 @@
     "word_id": "EN_V_0038",
     "prompt": "대조하다",
     "choices": [
-      "deal",
-      "quite",
-      "various",
+      "what",
+      "so",
+      "otherwise",
       "contrast"
     ],
     "answer": "contrast",
@@ -2747,10 +2747,10 @@
     "word_id": "EN_V_0039",
     "prompt": "relate",
     "choices": [
-      "가정하다",
       "관련시키다",
-      "보통",
-      "어딘가에"
+      "맥락",
+      "그러한",
+      "해로운"
     ],
     "answer": "관련시키다",
     "meaning": "관련시키다",
@@ -2761,10 +2761,10 @@
     "word_id": "EN_V_0039",
     "prompt": "관련시키다",
     "choices": [
-      "generally",
       "relate",
-      "anyone",
-      "choice"
+      "very",
+      "policy",
+      "mostly"
     ],
     "answer": "relate",
     "meaning": "관련시키다",
@@ -2775,10 +2775,10 @@
     "word_id": "EN_V_0040",
     "prompt": "connect",
     "choices": [
-      "기본적으로",
-      "복잡한",
+      "그러므로",
       "연결하다",
-      "가치"
+      "영향을 미치다",
+      "빠른"
     ],
     "answer": "연결하다",
     "meaning": "연결하다",
@@ -2789,10 +2789,10 @@
     "word_id": "EN_V_0040",
     "prompt": "연결하다",
     "choices": [
-      "directly",
-      "too",
-      "slightly",
-      "connect"
+      "likely",
+      "connect",
+      "support",
+      "quickly"
     ],
     "answer": "connect",
     "meaning": "연결하다",
@@ -2803,10 +2803,10 @@
     "word_id": "EN_V_0041",
     "prompt": "include",
     "choices": [
-      "빠른",
-      "포함하다",
-      "위험",
-      "강조하다"
+      "약간",
+      "원인",
+      "유용한",
+      "포함하다"
     ],
     "answer": "포함하다",
     "meaning": "포함하다",
@@ -2817,10 +2817,10 @@
     "word_id": "EN_V_0041",
     "prompt": "포함하다",
     "choices": [
-      "this",
       "include",
-      "same",
-      "emphasize"
+      "carefully",
+      "themselves",
+      "anything"
     ],
     "answer": "include",
     "meaning": "포함하다",
@@ -2831,10 +2831,10 @@
     "word_id": "EN_V_0042",
     "prompt": "contain",
     "choices": [
-      "개인",
+      "따로",
+      "같은",
       "포함하다",
-      "결과를 낳다",
-      "분배"
+      "주장하다"
     ],
     "answer": "포함하다",
     "meaning": "포함하다",
@@ -2845,10 +2845,10 @@
     "word_id": "EN_V_0042",
     "prompt": "포함하다",
     "choices": [
-      "contain",
-      "and",
-      "few",
-      "method"
+      "offer",
+      "something",
+      "since",
+      "contain"
     ],
     "answer": "contain",
     "meaning": "포함하다",
@@ -2859,10 +2859,10 @@
     "word_id": "EN_V_0043",
     "prompt": "involve",
     "choices": [
+      "이점",
+      "효과적인",
       "수반하다",
-      "나 자신",
-      "어려운",
-      "심각하게"
+      "이끌다"
     ],
     "answer": "수반하다",
     "meaning": "수반하다",
@@ -2873,10 +2873,10 @@
     "word_id": "EN_V_0043",
     "prompt": "수반하다",
     "choices": [
-      "possible",
-      "slightly",
+      "consider",
       "involve",
-      "specific"
+      "so",
+      "succeed"
     ],
     "answer": "involve",
     "meaning": "수반하다",
@@ -2887,10 +2887,10 @@
     "word_id": "EN_V_0044",
     "prompt": "depend",
     "choices": [
-      "적응하다",
-      "범위",
-      "의존하다",
-      "도전"
+      "창조하다",
+      "다시",
+      "사회",
+      "의존하다"
     ],
     "answer": "의존하다",
     "meaning": "의존하다",
@@ -2901,10 +2901,10 @@
     "word_id": "EN_V_0044",
     "prompt": "의존하다",
     "choices": [
-      "slow",
-      "adjust",
+      "simple",
       "depend",
-      "barely"
+      "scale",
+      "research"
     ],
     "answer": "depend",
     "meaning": "의존하다",
@@ -2915,10 +2915,10 @@
     "word_id": "EN_V_0045",
     "prompt": "rely",
     "choices": [
-      "행동",
-      "그러므로",
       "의지하다",
-      "누구의"
+      "포함하다",
+      "각각",
+      "거의 ~않다"
     ],
     "answer": "의지하다",
     "meaning": "의지하다",
@@ -2929,10 +2929,10 @@
     "word_id": "EN_V_0045",
     "prompt": "의지하다",
     "choices": [
-      "rely",
-      "every",
-      "complex",
-      "already"
+      "important",
+      "obvious",
+      "significant",
+      "rely"
     ],
     "answer": "rely",
     "meaning": "의지하다",
@@ -2943,10 +2943,10 @@
     "word_id": "EN_V_0046",
     "prompt": "focus",
     "choices": [
-      "우리 자신들",
-      "형성하다",
-      "환경의",
-      "집중하다"
+      "공동체",
+      "그렇지 않으면",
+      "집중하다",
+      "~이후로"
     ],
     "answer": "집중하다",
     "meaning": "집중하다",
@@ -2957,10 +2957,10 @@
     "word_id": "EN_V_0046",
     "prompt": "집중하다",
     "choices": [
+      "essential",
+      "either",
       "focus",
-      "risk",
-      "general",
-      "many"
+      "those"
     ],
     "answer": "focus",
     "meaning": "집중하다",
@@ -2971,10 +2971,10 @@
     "word_id": "EN_V_0047",
     "prompt": "emphasize",
     "choices": [
-      "기능",
-      "무언가",
-      "강조하다",
-      "무제한의"
+      "긍정적인",
+      "제한된",
+      "일부",
+      "강조하다"
     ],
     "answer": "강조하다",
     "meaning": "강조하다",
@@ -2985,10 +2985,10 @@
     "word_id": "EN_V_0047",
     "prompt": "강조하다",
     "choices": [
-      "likely",
-      "produce",
+      "distribution",
+      "focus",
       "emphasize",
-      "only"
+      "contrast"
     ],
     "answer": "emphasize",
     "meaning": "강조하다",
@@ -2999,10 +2999,10 @@
     "word_id": "EN_V_0048",
     "prompt": "highlight",
     "choices": [
-      "모든",
-      "다시",
-      "중대한",
-      "강조하다"
+      "강조하다",
+      "왜냐하면",
+      "아직",
+      "가장 많은"
     ],
     "answer": "강조하다",
     "meaning": "강조하다",
@@ -3013,10 +3013,10 @@
     "word_id": "EN_V_0048",
     "prompt": "강조하다",
     "choices": [
-      "and",
+      "approach",
       "highlight",
-      "appropriate",
-      "provide"
+      "likely",
+      "environment"
     ],
     "answer": "highlight",
     "meaning": "강조하다",
@@ -3027,10 +3027,10 @@
     "word_id": "EN_V_0049",
     "prompt": "recognize",
     "choices": [
-      "둘 다 ~아닌",
-      "일반적인",
-      "대부분",
-      "인식하다"
+      "인식하다",
+      "논쟁",
+      "완전히",
+      "문화"
     ],
     "answer": "인식하다",
     "meaning": "인식하다",
@@ -3041,9 +3041,9 @@
     "word_id": "EN_V_0049",
     "prompt": "인식하다",
     "choices": [
-      "slightly",
-      "principle",
-      "define",
+      "trend",
+      "available",
+      "rapid",
       "recognize"
     ],
     "answer": "recognize",
@@ -3055,10 +3055,10 @@
     "word_id": "EN_V_0050",
     "prompt": "realize",
     "choices": [
-      "~전에",
       "깨닫다",
-      "비록 ~일지라도",
-      "요구하다"
+      "빠른",
+      "세대",
+      "여전히"
     ],
     "answer": "깨닫다",
     "meaning": "깨닫다",
@@ -3070,9 +3070,9 @@
     "prompt": "깨닫다",
     "choices": [
       "realize",
-      "separately",
-      "minor",
-      "this"
+      "herself",
+      "carefully",
+      "change"
     ],
     "answer": "realize",
     "meaning": "깨닫다",
@@ -3083,10 +3083,10 @@
     "word_id": "EN_V_0051",
     "prompt": "understand",
     "choices": [
-      "다시",
-      "그래서",
-      "여기다",
-      "이해하다"
+      "너무",
+      "이해하다",
+      "결코 ~않다",
+      "어디든지"
     ],
     "answer": "이해하다",
     "meaning": "이해하다",
@@ -3097,10 +3097,10 @@
     "word_id": "EN_V_0051",
     "prompt": "이해하다",
     "choices": [
-      "indirectly",
-      "this",
-      "oppose",
-      "understand"
+      "depend",
+      "understand",
+      "something",
+      "lead"
     ],
     "answer": "understand",
     "meaning": "이해하다",
@@ -3111,10 +3111,10 @@
     "word_id": "EN_V_0052",
     "prompt": "interpret",
     "choices": [
-      "그러한",
+      "성공하다",
       "해석하다",
-      "너무",
-      "가끔"
+      "일부",
+      "환경의"
     ],
     "answer": "해석하다",
     "meaning": "해석하다",
@@ -3125,10 +3125,10 @@
     "word_id": "EN_V_0052",
     "prompt": "해석하다",
     "choices": [
-      "constant",
-      "income",
-      "fail",
-      "interpret"
+      "specific",
+      "interpret",
+      "totally",
+      "assume"
     ],
     "answer": "interpret",
     "meaning": "해석하다",
@@ -3139,10 +3139,10 @@
     "word_id": "EN_V_0053",
     "prompt": "respond",
     "choices": [
+      "그것 자체",
+      "필요한",
       "반응하다",
-      "처리하다",
-      "모든 것",
-      "함께"
+      "그러므로"
     ],
     "answer": "반응하다",
     "meaning": "반응하다",
@@ -3153,10 +3153,10 @@
     "word_id": "EN_V_0053",
     "prompt": "반응하다",
     "choices": [
-      "benefit",
-      "as",
+      "offer",
+      "role",
       "respond",
-      "lead"
+      "nothing"
     ],
     "answer": "respond",
     "meaning": "반응하다",
@@ -3168,9 +3168,9 @@
     "prompt": "react",
     "choices": [
       "반응하다",
-      "무엇",
-      "일부",
-      "주장"
+      "문화",
+      "더 많은",
+      "~후에"
     ],
     "answer": "반응하다",
     "meaning": "반응하다",
@@ -3181,10 +3181,10 @@
     "word_id": "EN_V_0054",
     "prompt": "반응하다",
     "choices": [
-      "environment",
+      "soon",
       "react",
-      "separately",
-      "itself"
+      "provide",
+      "every"
     ],
     "answer": "react",
     "meaning": "반응하다",
@@ -3195,9 +3195,9 @@
     "word_id": "EN_V_0055",
     "prompt": "adapt",
     "choices": [
-      "부",
-      "너무",
-      "원칙",
+      "책임",
+      "가장 많은",
+      "~보다",
       "적응하다"
     ],
     "answer": "적응하다",
@@ -3209,10 +3209,10 @@
     "word_id": "EN_V_0055",
     "prompt": "적응하다",
     "choices": [
-      "since",
-      "basically",
       "adapt",
-      "function"
+      "if",
+      "unlimited",
+      "yet"
     ],
     "answer": "adapt",
     "meaning": "적응하다",
@@ -3223,10 +3223,10 @@
     "word_id": "EN_V_0056",
     "prompt": "adjust",
     "choices": [
-      "그러므로",
-      "두 번",
-      "거의 ~않다",
-      "조절하다"
+      "비교하다",
+      "자주",
+      "조절하다",
+      "증거"
     ],
     "answer": "조절하다",
     "meaning": "조절하다",
@@ -3238,9 +3238,9 @@
     "prompt": "조절하다",
     "choices": [
       "adjust",
-      "whom",
-      "separately",
-      "slow"
+      "theory",
+      "society",
+      "normally"
     ],
     "answer": "adjust",
     "meaning": "조절하다",
@@ -3252,9 +3252,9 @@
     "prompt": "achieve",
     "choices": [
       "달성하다",
-      "선택",
-      "여기",
-      "개선하다"
+      "제안하다",
+      "필요한",
+      "이끌다"
     ],
     "answer": "달성하다",
     "meaning": "달성하다",
@@ -3265,10 +3265,10 @@
     "word_id": "EN_V_0057",
     "prompt": "달성하다",
     "choices": [
-      "react",
       "achieve",
-      "similar",
-      "community"
+      "community",
+      "analysis",
+      "local"
     ],
     "answer": "achieve",
     "meaning": "달성하다",
@@ -3279,10 +3279,10 @@
     "word_id": "EN_V_0058",
     "prompt": "accomplish",
     "choices": [
-      "개선하다",
-      "비슷한",
+      "결과를 낳다",
+      "간접적으로",
       "성취하다",
-      "항상"
+      "깨닫다"
     ],
     "answer": "성취하다",
     "meaning": "성취하다",
@@ -3293,10 +3293,10 @@
     "word_id": "EN_V_0058",
     "prompt": "성취하다",
     "choices": [
-      "similar",
+      "slightly",
+      "all",
       "accomplish",
-      "explain",
-      "support"
+      "which"
     ],
     "answer": "accomplish",
     "meaning": "성취하다",
@@ -3307,10 +3307,10 @@
     "word_id": "EN_V_0059",
     "prompt": "fail",
     "choices": [
-      "흔한",
+      "강조하다",
+      "인식하다",
       "실패하다",
-      "만약 ~라면",
-      "조절하다"
+      "영구적인"
     ],
     "answer": "실패하다",
     "meaning": "실패하다",
@@ -3321,10 +3321,10 @@
     "word_id": "EN_V_0059",
     "prompt": "실패하다",
     "choices": [
-      "relationship",
+      "than",
+      "or",
       "fail",
-      "consider",
-      "however"
+      "contain"
     ],
     "answer": "fail",
     "meaning": "실패하다",
@@ -3335,10 +3335,10 @@
     "word_id": "EN_V_0060",
     "prompt": "succeed",
     "choices": [
-      "범위",
-      "기회",
-      "성공하다",
-      "일부"
+      "실패하다",
+      "처리하다",
+      "반대하다",
+      "성공하다"
     ],
     "answer": "성공하다",
     "meaning": "성공하다",
@@ -3349,10 +3349,10 @@
     "word_id": "EN_V_0060",
     "prompt": "성공하다",
     "choices": [
-      "appropriate",
-      "succeed",
-      "handle",
-      "communication"
+      "impossible",
+      "here",
+      "negative",
+      "succeed"
     ],
     "answer": "succeed",
     "meaning": "성공하다",
@@ -3363,10 +3363,10 @@
     "word_id": "EN_A_0001",
     "prompt": "important",
     "choices": [
+      "항상",
       "중요한",
-      "아무도 ~않다",
-      "생산하다",
-      "영구적인"
+      "둘 중 하나",
+      "해로운"
     ],
     "answer": "중요한",
     "meaning": "중요한",
@@ -3378,9 +3378,9 @@
     "prompt": "중요한",
     "choices": [
       "important",
-      "then",
-      "though",
-      "factor"
+      "after",
+      "improve",
+      "oppose"
     ],
     "answer": "important",
     "meaning": "중요한",
@@ -3391,10 +3391,10 @@
     "word_id": "EN_A_0002",
     "prompt": "significant",
     "choices": [
-      "느린",
-      "가치",
-      "둘 중 하나",
-      "중요한"
+      "중요한",
+      "모두",
+      "항상",
+      "아무것도 ~않다"
     ],
     "answer": "중요한",
     "meaning": "중요한",
@@ -3405,10 +3405,10 @@
     "word_id": "EN_A_0002",
     "prompt": "중요한",
     "choices": [
-      "accessible",
-      "create",
-      "together",
-      "significant"
+      "significant",
+      "similar",
+      "so",
+      "limited"
     ],
     "answer": "significant",
     "meaning": "중요한",
@@ -3419,10 +3419,10 @@
     "word_id": "EN_A_0003",
     "prompt": "essential",
     "choices": [
-      "적응하다",
+      "모든 것",
+      "결코 ~않다",
       "필수적인",
-      "~하는 동안",
-      "너 자신"
+      "분명한"
     ],
     "answer": "필수적인",
     "meaning": "필수적인",
@@ -3433,10 +3433,10 @@
     "word_id": "EN_A_0003",
     "prompt": "필수적인",
     "choices": [
-      "neither",
-      "therefore",
-      "essential",
-      "form"
+      "while",
+      "standard",
+      "policy",
+      "essential"
     ],
     "answer": "essential",
     "meaning": "필수적인",
@@ -3447,10 +3447,10 @@
     "word_id": "EN_A_0004",
     "prompt": "necessary",
     "choices": [
-      "기준",
-      "무언가",
-      "지역의",
-      "필요한"
+      "필요한",
+      "각각",
+      "한 번",
+      "아무도 ~않다"
     ],
     "answer": "필요한",
     "meaning": "필요한",
@@ -3461,10 +3461,10 @@
     "word_id": "EN_A_0004",
     "prompt": "필요한",
     "choices": [
-      "process",
-      "cause",
       "necessary",
-      "certain"
+      "fail",
+      "global",
+      "offer"
     ],
     "answer": "necessary",
     "meaning": "필요한",
@@ -3475,10 +3475,10 @@
     "word_id": "EN_A_0005",
     "prompt": "critical",
     "choices": [
+      "관련시키다",
       "중대한",
-      "비슷한",
-      "통제",
-      "최근의"
+      "필수적인",
+      "같은"
     ],
     "answer": "중대한",
     "meaning": "중대한",
@@ -3489,10 +3489,10 @@
     "word_id": "EN_A_0005",
     "prompt": "중대한",
     "choices": [
-      "adapt",
-      "unlimited",
+      "rapid",
       "critical",
-      "even"
+      "many",
+      "unless"
     ],
     "answer": "critical",
     "meaning": "중대한",
@@ -3504,9 +3504,9 @@
     "prompt": "major",
     "choices": [
       "주요한",
-      "영향",
-      "약간",
-      "접근법"
+      "더 많은",
+      "가치",
+      "경향"
     ],
     "answer": "주요한",
     "meaning": "주요한",
@@ -3517,10 +3517,10 @@
     "word_id": "EN_A_0006",
     "prompt": "주요한",
     "choices": [
-      "social",
-      "ourselves",
       "major",
-      "react"
+      "otherwise",
+      "standard",
+      "principle"
     ],
     "answer": "major",
     "meaning": "주요한",
@@ -3531,10 +3531,10 @@
     "word_id": "EN_A_0007",
     "prompt": "minor",
     "choices": [
+      "거의 없는 (가산)",
+      "해로운",
       "그러한",
-      "사소한",
-      "인구",
-      "야기하다"
+      "사소한"
     ],
     "answer": "사소한",
     "meaning": "사소한",
@@ -3545,10 +3545,10 @@
     "word_id": "EN_A_0007",
     "prompt": "사소한",
     "choices": [
-      "strongly",
-      "general",
-      "structure",
-      "minor"
+      "harmful",
+      "impact",
+      "minor",
+      "likely"
     ],
     "answer": "minor",
     "meaning": "사소한",
@@ -3559,9 +3559,9 @@
     "word_id": "EN_A_0008",
     "prompt": "common",
     "choices": [
-      "세대",
-      "문화의",
-      "긍정적인",
+      "접근법",
+      "기회",
+      "거의 ~않다",
       "흔한"
     ],
     "answer": "흔한",
@@ -3573,10 +3573,10 @@
     "word_id": "EN_A_0008",
     "prompt": "흔한",
     "choices": [
-      "necessary",
-      "change",
-      "common",
-      "specific"
+      "unless",
+      "form",
+      "effect",
+      "common"
     ],
     "answer": "common",
     "meaning": "흔한",
@@ -3587,9 +3587,9 @@
     "word_id": "EN_A_0009",
     "prompt": "general",
     "choices": [
-      "일시적인",
-      "필수적인",
-      "세계적인",
+      "그렇지 않으면",
+      "위험",
+      "둘 다",
       "일반적인"
     ],
     "answer": "일반적인",
@@ -3601,10 +3601,10 @@
     "word_id": "EN_A_0009",
     "prompt": "일반적인",
     "choices": [
-      "specific",
-      "issue",
-      "permanent",
-      "general"
+      "general",
+      "individual",
+      "here",
+      "significant"
     ],
     "answer": "general",
     "meaning": "일반적인",
@@ -3616,9 +3616,9 @@
     "prompt": "specific",
     "choices": [
       "구체적인",
-      "명백하게",
-      "따로",
-      "고려하다"
+      "분배",
+      "분석하다",
+      "가치"
     ],
     "answer": "구체적인",
     "meaning": "구체적인",
@@ -3629,10 +3629,10 @@
     "word_id": "EN_A_0010",
     "prompt": "구체적인",
     "choices": [
-      "quite",
+      "many",
+      "offer",
       "specific",
-      "society",
-      "economic"
+      "uncertain"
     ],
     "answer": "specific",
     "meaning": "구체적인",
@@ -3643,10 +3643,10 @@
     "word_id": "EN_A_0011",
     "prompt": "various",
     "choices": [
-      "~할 때마다",
-      "다양한",
-      "자원",
-      "같은"
+      "저기",
+      "맥락",
+      "다른",
+      "다양한"
     ],
     "answer": "다양한",
     "meaning": "다양한",
@@ -3657,10 +3657,10 @@
     "word_id": "EN_A_0011",
     "prompt": "다양한",
     "choices": [
-      "same",
-      "structure",
+      "minor",
+      "until",
       "various",
-      "limit"
+      "limited"
     ],
     "answer": "various",
     "meaning": "다양한",
@@ -3671,10 +3671,10 @@
     "word_id": "EN_A_0012",
     "prompt": "different",
     "choices": [
-      "반대하다",
-      "직접적으로",
-      "그것 자체",
-      "다른"
+      "환경의",
+      "규모",
+      "다른",
+      "관리하다"
     ],
     "answer": "다른",
     "meaning": "다른",
@@ -3685,9 +3685,9 @@
     "word_id": "EN_A_0012",
     "prompt": "다른",
     "choices": [
-      "understand",
-      "whereas",
-      "community",
+      "unlimited",
+      "consider",
+      "support",
       "different"
     ],
     "answer": "different",
@@ -3699,10 +3699,10 @@
     "word_id": "EN_A_0013",
     "prompt": "similar",
     "choices": [
-      "둘 다 ~아닌",
-      "단순한",
+      "같은",
+      "행동",
       "비슷한",
-      "의존하다"
+      "쉽게"
     ],
     "answer": "비슷한",
     "meaning": "비슷한",
@@ -3713,10 +3713,10 @@
     "word_id": "EN_A_0013",
     "prompt": "비슷한",
     "choices": [
-      "only",
+      "manage",
+      "social",
       "similar",
-      "understand",
-      "realize"
+      "directly"
     ],
     "answer": "similar",
     "meaning": "비슷한",
@@ -3727,10 +3727,10 @@
     "word_id": "EN_A_0014",
     "prompt": "same",
     "choices": [
-      "경제의",
-      "명확한",
+      "줄이다",
       "같은",
-      "~까지"
+      "증가하다",
+      "완전히"
     ],
     "answer": "같은",
     "meaning": "같은",
@@ -3741,10 +3741,10 @@
     "word_id": "EN_A_0014",
     "prompt": "같은",
     "choices": [
-      "impossible",
-      "culture",
-      "same",
-      "wealth"
+      "because",
+      "behavior",
+      "since",
+      "same"
     ],
     "answer": "same",
     "meaning": "같은",
@@ -3756,9 +3756,9 @@
     "prompt": "related",
     "choices": [
       "관련된",
-      "심지어",
-      "이해하다",
-      "형성하다"
+      "허용하다",
+      "그것",
+      "저것들"
     ],
     "answer": "관련된",
     "meaning": "관련된",
@@ -3769,10 +3769,10 @@
     "word_id": "EN_A_0015",
     "prompt": "관련된",
     "choices": [
+      "actually",
+      "since",
       "related",
-      "positive",
-      "both",
-      "complex"
+      "traditional"
     ],
     "answer": "related",
     "meaning": "관련된",
@@ -3783,10 +3783,10 @@
     "word_id": "EN_A_0016",
     "prompt": "relevant",
     "choices": [
-      "관련 있는",
-      "관련된",
-      "의존하다",
-      "모든"
+      "사실은",
+      "반면에",
+      "가정하다",
+      "관련 있는"
     ],
     "answer": "관련 있는",
     "meaning": "관련 있는",
@@ -3797,10 +3797,10 @@
     "word_id": "EN_A_0016",
     "prompt": "관련 있는",
     "choices": [
-      "method",
-      "collective",
+      "few",
       "relevant",
-      "reduce"
+      "whenever",
+      "as"
     ],
     "answer": "relevant",
     "meaning": "관련 있는",
@@ -3811,10 +3811,10 @@
     "word_id": "EN_A_0017",
     "prompt": "appropriate",
     "choices": [
-      "지역의",
+      "다루다",
       "적절한",
-      "기회",
-      "적합한"
+      "지역의",
+      "긍정적인"
     ],
     "answer": "적절한",
     "meaning": "적절한",
@@ -3825,10 +3825,10 @@
     "word_id": "EN_A_0017",
     "prompt": "적절한",
     "choices": [
+      "argue",
       "appropriate",
-      "culture",
-      "highlight",
-      "normally"
+      "lead",
+      "soon"
     ],
     "answer": "appropriate",
     "meaning": "적절한",
@@ -3839,9 +3839,9 @@
     "word_id": "EN_A_0018",
     "prompt": "suitable",
     "choices": [
-      "거의 없는 (가산)",
-      "행동",
-      "자주",
+      "~전에",
+      "환경",
+      "결과를 낳다",
       "적합한"
     ],
     "answer": "적합한",
@@ -3853,10 +3853,10 @@
     "word_id": "EN_A_0018",
     "prompt": "적합한",
     "choices": [
-      "suitable",
-      "always",
-      "barely",
-      "generation"
+      "constant",
+      "benefit",
+      "necessary",
+      "suitable"
     ],
     "answer": "suitable",
     "meaning": "적합한",
@@ -3867,10 +3867,10 @@
     "word_id": "EN_A_0019",
     "prompt": "effective",
     "choices": [
-      "효과적인",
-      "개인",
-      "세계적인",
-      "여기다"
+      "어디든지",
+      "관리하다",
+      "중요한",
+      "효과적인"
     ],
     "answer": "효과적인",
     "meaning": "효과적인",
@@ -3881,10 +3881,10 @@
     "word_id": "EN_A_0019",
     "prompt": "효과적인",
     "choices": [
-      "easy",
-      "impact",
+      "rather",
+      "realize",
       "effective",
-      "contrast"
+      "collective"
     ],
     "answer": "effective",
     "meaning": "효과적인",
@@ -3895,10 +3895,10 @@
     "word_id": "EN_A_0020",
     "prompt": "efficient",
     "choices": [
+      "둘 다",
+      "불가능한",
       "효율적인",
-      "일부",
-      "환경",
-      "범위"
+      "효과적인"
     ],
     "answer": "효율적인",
     "meaning": "효율적인",
@@ -3909,10 +3909,10 @@
     "word_id": "EN_A_0020",
     "prompt": "효율적인",
     "choices": [
-      "rather",
-      "reduce",
       "efficient",
-      "system"
+      "even",
+      "once",
+      "whose"
     ],
     "answer": "efficient",
     "meaning": "효율적인",
@@ -3923,10 +3923,10 @@
     "word_id": "EN_A_0021",
     "prompt": "useful",
     "choices": [
+      "흔한",
+      "문화의",
       "유용한",
-      "아직",
-      "~할 때마다",
-      "도움이 되는"
+      "보통"
     ],
     "answer": "유용한",
     "meaning": "유용한",
@@ -3937,10 +3937,10 @@
     "word_id": "EN_A_0021",
     "prompt": "유용한",
     "choices": [
-      "each",
-      "collective",
+      "both",
+      "result",
       "useful",
-      "population"
+      "social"
     ],
     "answer": "useful",
     "meaning": "유용한",
@@ -3952,9 +3952,9 @@
     "prompt": "helpful",
     "choices": [
       "도움이 되는",
-      "그렇지 않으면",
-      "그때",
-      "많은"
+      "심각하게",
+      "명확한",
+      "의존하다"
     ],
     "answer": "도움이 되는",
     "meaning": "도움이 되는",
@@ -3965,10 +3965,10 @@
     "word_id": "EN_A_0022",
     "prompt": "도움이 되는",
     "choices": [
-      "while",
+      "important",
       "helpful",
-      "build",
-      "obviously"
+      "solution",
+      "connect"
     ],
     "answer": "helpful",
     "meaning": "도움이 되는",
@@ -3979,10 +3979,10 @@
     "word_id": "EN_A_0023",
     "prompt": "harmful",
     "choices": [
-      "명백하게",
+      "성공하다",
+      "책임",
       "해로운",
-      "우리 자신들",
-      "행동"
+      "그들 자신"
     ],
     "answer": "해로운",
     "meaning": "해로운",
@@ -3993,10 +3993,10 @@
     "word_id": "EN_A_0023",
     "prompt": "해로운",
     "choices": [
-      "temporary",
-      "harmful",
-      "explain",
-      "responsibility"
+      "function",
+      "little",
+      "themselves",
+      "harmful"
     ],
     "answer": "harmful",
     "meaning": "해로운",
@@ -4007,10 +4007,10 @@
     "word_id": "EN_A_0024",
     "prompt": "positive",
     "choices": [
-      "수반하다",
-      "영향력",
-      "인식하다",
-      "긍정적인"
+      "강하게",
+      "왜냐하면",
+      "긍정적인",
+      "여전히"
     ],
     "answer": "긍정적인",
     "meaning": "긍정적인",
@@ -4021,10 +4021,10 @@
     "word_id": "EN_A_0024",
     "prompt": "긍정적인",
     "choices": [
-      "little",
-      "emphasize",
-      "while",
-      "positive"
+      "positive",
+      "there",
+      "all",
+      "economic"
     ],
     "answer": "positive",
     "meaning": "긍정적인",
@@ -4035,10 +4035,10 @@
     "word_id": "EN_A_0025",
     "prompt": "negative",
     "choices": [
-      "명확한",
-      "결과를 낳다",
+      "한 번",
       "부정적인",
-      "저기"
+      "아무도 ~않다",
+      "여기"
     ],
     "answer": "부정적인",
     "meaning": "부정적인",
@@ -4049,10 +4049,10 @@
     "word_id": "EN_A_0025",
     "prompt": "부정적인",
     "choices": [
-      "provide",
-      "allow",
-      "negative",
-      "major"
+      "result",
+      "seriously",
+      "compare",
+      "negative"
     ],
     "answer": "negative",
     "meaning": "부정적인",
@@ -4063,10 +4063,10 @@
     "word_id": "EN_A_0026",
     "prompt": "possible",
     "choices": [
-      "~까지",
-      "제안하다",
+      "생산하다",
       "가능한",
-      "다른"
+      "드물게",
+      "어디에나"
     ],
     "answer": "가능한",
     "meaning": "가능한",
@@ -4077,10 +4077,10 @@
     "word_id": "EN_A_0026",
     "prompt": "가능한",
     "choices": [
+      "collective",
+      "possible",
       "when",
-      "permanent",
-      "now",
-      "possible"
+      "involve"
     ],
     "answer": "possible",
     "meaning": "가능한",
@@ -4091,10 +4091,10 @@
     "word_id": "EN_A_0027",
     "prompt": "impossible",
     "choices": [
-      "적절한",
-      "영구적인",
       "불가능한",
-      "어떤 것"
+      "주장하다",
+      "영향력",
+      "~후에"
     ],
     "answer": "불가능한",
     "meaning": "불가능한",
@@ -4106,9 +4106,9 @@
     "prompt": "불가능한",
     "choices": [
       "impossible",
-      "understand",
-      "cultural",
-      "before"
+      "different",
+      "analysis",
+      "varied"
     ],
     "answer": "impossible",
     "meaning": "불가능한",
@@ -4119,10 +4119,10 @@
     "word_id": "EN_A_0028",
     "prompt": "likely",
     "choices": [
-      "해석하다",
-      "기준",
+      "줄이다",
       "가능성이 높은",
-      "비슷한"
+      "논쟁",
+      "하지만"
     ],
     "answer": "가능성이 높은",
     "meaning": "가능성이 높은",
@@ -4133,10 +4133,10 @@
     "word_id": "EN_A_0028",
     "prompt": "가능성이 높은",
     "choices": [
-      "someone",
-      "focus",
+      "unlikely",
+      "stable",
       "likely",
-      "distribution"
+      "instead"
     ],
     "answer": "likely",
     "meaning": "가능성이 높은",
@@ -4147,10 +4147,10 @@
     "word_id": "EN_A_0029",
     "prompt": "unlikely",
     "choices": [
-      "비슷한",
+      "지지하다",
       "가능성이 낮은",
-      "너무",
-      "방법"
+      "정의하다",
+      "다시"
     ],
     "answer": "가능성이 낮은",
     "meaning": "가능성이 낮은",
@@ -4161,10 +4161,10 @@
     "word_id": "EN_A_0029",
     "prompt": "가능성이 낮은",
     "choices": [
-      "little",
-      "particularly",
+      "local",
       "unlikely",
-      "likely"
+      "support",
+      "especially"
     ],
     "answer": "unlikely",
     "meaning": "가능성이 낮은",
@@ -4175,10 +4175,10 @@
     "word_id": "EN_A_0030",
     "prompt": "certain",
     "choices": [
-      "세계적인",
-      "결과를 낳다",
-      "확실한",
-      "분명한"
+      "체계",
+      "여기",
+      "중요한",
+      "확실한"
     ],
     "answer": "확실한",
     "meaning": "확실한",
@@ -4189,10 +4189,10 @@
     "word_id": "EN_A_0030",
     "prompt": "확실한",
     "choices": [
-      "certain",
-      "communication",
-      "method",
-      "generally"
+      "although",
+      "handle",
+      "resource",
+      "certain"
     ],
     "answer": "certain",
     "meaning": "확실한",
@@ -4203,9 +4203,9 @@
     "word_id": "EN_A_0031",
     "prompt": "uncertain",
     "choices": [
-      "야기하다",
-      "쉬운",
-      "기준",
+      "행동",
+      "이것들",
+      "어디에나",
       "불확실한"
     ],
     "answer": "불확실한",
@@ -4218,9 +4218,9 @@
     "prompt": "불확실한",
     "choices": [
       "uncertain",
-      "factor",
-      "evidence",
-      "very"
+      "easy",
+      "treat",
+      "decision"
     ],
     "answer": "uncertain",
     "meaning": "불확실한",
@@ -4232,9 +4232,9 @@
     "prompt": "clear",
     "choices": [
       "명확한",
-      "성취하다",
-      "처리하다",
-      "개인의"
+      "해로운",
+      "효율적인",
+      "주로"
     ],
     "answer": "명확한",
     "meaning": "명확한",
@@ -4245,10 +4245,10 @@
     "word_id": "EN_A_0032",
     "prompt": "명확한",
     "choices": [
-      "temporary",
       "clear",
+      "recognize",
       "appropriate",
-      "choice"
+      "focus"
     ],
     "answer": "clear",
     "meaning": "명확한",
@@ -4259,10 +4259,10 @@
     "word_id": "EN_A_0033",
     "prompt": "obvious",
     "choices": [
-      "현대의",
-      "거의 ~않다",
-      "일부",
-      "분명한"
+      "설명하다",
+      "분명한",
+      "무제한의",
+      "유지하다"
     ],
     "answer": "분명한",
     "meaning": "분명한",
@@ -4273,10 +4273,10 @@
     "word_id": "EN_A_0033",
     "prompt": "분명한",
     "choices": [
+      "normally",
       "obvious",
-      "lead",
-      "so",
-      "together"
+      "adjust",
+      "rarely"
     ],
     "answer": "obvious",
     "meaning": "분명한",
@@ -4287,10 +4287,10 @@
     "word_id": "EN_A_0034",
     "prompt": "complex",
     "choices": [
+      "단지",
+      "다른",
       "복잡한",
-      "저것",
-      "건설하다",
-      "결정"
+      "경제의"
     ],
     "answer": "복잡한",
     "meaning": "복잡한",
@@ -4301,10 +4301,10 @@
     "word_id": "EN_A_0034",
     "prompt": "복잡한",
     "choices": [
-      "even",
-      "define",
       "complex",
-      "only"
+      "structure",
+      "general",
+      "modern"
     ],
     "answer": "complex",
     "meaning": "복잡한",
@@ -4315,10 +4315,10 @@
     "word_id": "EN_A_0035",
     "prompt": "simple",
     "choices": [
-      "접근법",
-      "설명하다",
+      "인구",
       "단순한",
-      "다른"
+      "관련시키다",
+      "가능한"
     ],
     "answer": "단순한",
     "meaning": "단순한",
@@ -4329,10 +4329,10 @@
     "word_id": "EN_A_0035",
     "prompt": "단순한",
     "choices": [
-      "minor",
-      "indirectly",
-      "anywhere",
-      "simple"
+      "simple",
+      "result",
+      "later",
+      "impact"
     ],
     "answer": "simple",
     "meaning": "단순한",
@@ -4343,10 +4343,10 @@
     "word_id": "EN_A_0036",
     "prompt": "difficult",
     "choices": [
-      "무제한의",
+      "안정적인",
       "어려운",
-      "이용 가능한",
-      "기본적으로"
+      "의지하다",
+      "그들 자신"
     ],
     "answer": "어려운",
     "meaning": "어려운",
@@ -4357,10 +4357,10 @@
     "word_id": "EN_A_0036",
     "prompt": "어려운",
     "choices": [
-      "assume",
-      "slowly",
+      "certain",
+      "society",
       "difficult",
-      "separately"
+      "usually"
     ],
     "answer": "difficult",
     "meaning": "어려운",
@@ -4371,9 +4371,9 @@
     "word_id": "EN_A_0037",
     "prompt": "easy",
     "choices": [
-      "가장 많은",
-      "도전",
-      "성취하다",
+      "분명히",
+      "그녀 자신",
+      "기본적으로",
       "쉬운"
     ],
     "answer": "쉬운",
@@ -4385,9 +4385,9 @@
     "word_id": "EN_A_0037",
     "prompt": "쉬운",
     "choices": [
-      "whereas",
-      "communication",
-      "challenge",
+      "build",
+      "quickly",
+      "effect",
       "easy"
     ],
     "answer": "easy",
@@ -4399,10 +4399,10 @@
     "word_id": "EN_A_0038",
     "prompt": "available",
     "choices": [
-      "지역의",
-      "체계",
-      "이용 가능한",
-      "해로운"
+      "느린",
+      "건설하다",
+      "세대",
+      "이용 가능한"
     ],
     "answer": "이용 가능한",
     "meaning": "이용 가능한",
@@ -4413,10 +4413,10 @@
     "word_id": "EN_A_0038",
     "prompt": "이용 가능한",
     "choices": [
-      "handle",
-      "although",
-      "available",
-      "slowly"
+      "social",
+      "twice",
+      "local",
+      "available"
     ],
     "answer": "available",
     "meaning": "이용 가능한",
@@ -4428,9 +4428,9 @@
     "prompt": "accessible",
     "choices": [
       "접근 가능한",
-      "거의",
-      "개인",
-      "지역의"
+      "어딘가에",
+      "적응하다",
+      "쉽게"
     ],
     "answer": "접근 가능한",
     "meaning": "접근 가능한",
@@ -4441,9 +4441,9 @@
     "word_id": "EN_A_0039",
     "prompt": "접근 가능한",
     "choices": [
-      "those",
-      "everywhere",
-      "most",
+      "clearly",
+      "obviously",
+      "however",
       "accessible"
     ],
     "answer": "accessible",
@@ -4455,10 +4455,10 @@
     "word_id": "EN_A_0040",
     "prompt": "limited",
     "choices": [
+      "보통",
       "제한된",
-      "한계",
-      "줄이다",
-      "지지하다"
+      "요구하다",
+      "명백하게"
     ],
     "answer": "제한된",
     "meaning": "제한된",
@@ -4469,10 +4469,10 @@
     "word_id": "EN_A_0040",
     "prompt": "제한된",
     "choices": [
-      "limited",
-      "again",
-      "social",
-      "many"
+      "choice",
+      "little",
+      "few",
+      "limited"
     ],
     "answer": "limited",
     "meaning": "제한된",
@@ -4483,10 +4483,10 @@
     "word_id": "EN_A_0041",
     "prompt": "unlimited",
     "choices": [
-      "주장하다",
-      "적합한",
-      "무제한의",
-      "쉽게"
+      "매우",
+      "지금",
+      "이용 가능한",
+      "무제한의"
     ],
     "answer": "무제한의",
     "meaning": "무제한의",
@@ -4497,10 +4497,10 @@
     "word_id": "EN_A_0041",
     "prompt": "무제한의",
     "choices": [
+      "whereas",
+      "all",
       "unlimited",
-      "manage",
-      "regard",
-      "almost"
+      "more"
     ],
     "answer": "unlimited",
     "meaning": "무제한의",
@@ -4511,10 +4511,10 @@
     "word_id": "EN_A_0042",
     "prompt": "varied",
     "choices": [
-      "그들 자신",
-      "깨닫다",
       "다양한",
-      "단순한"
+      "거의 없는 (불가산)",
+      "힘",
+      "인식하다"
     ],
     "answer": "다양한",
     "meaning": "다양한",
@@ -4525,10 +4525,10 @@
     "word_id": "EN_A_0042",
     "prompt": "다양한",
     "choices": [
-      "basically",
       "varied",
-      "never",
-      "value"
+      "prevent",
+      "change",
+      "environmental"
     ],
     "answer": "varied",
     "meaning": "다양한",
@@ -4539,10 +4539,10 @@
     "word_id": "EN_A_0043",
     "prompt": "stable",
     "choices": [
-      "여기",
+      "지지하다",
       "안정적인",
-      "깨닫다",
-      "심지어"
+      "구체적인",
+      "문화"
     ],
     "answer": "안정적인",
     "meaning": "안정적인",
@@ -4553,10 +4553,10 @@
     "word_id": "EN_A_0043",
     "prompt": "안정적인",
     "choices": [
-      "appropriate",
-      "twice",
       "stable",
-      "affect"
+      "structure",
+      "or",
+      "later"
     ],
     "answer": "stable",
     "meaning": "안정적인",
@@ -4567,10 +4567,10 @@
     "word_id": "EN_A_0044",
     "prompt": "unstable",
     "choices": [
-      "불안정한",
-      "연구",
-      "더 많은",
-      "무엇"
+      "결정",
+      "단순한",
+      "공동체",
+      "불안정한"
     ],
     "answer": "불안정한",
     "meaning": "불안정한",
@@ -4581,10 +4581,10 @@
     "word_id": "EN_A_0044",
     "prompt": "불안정한",
     "choices": [
-      "relationship",
-      "constant",
-      "useful",
-      "unstable"
+      "unstable",
+      "however",
+      "than",
+      "few"
     ],
     "answer": "unstable",
     "meaning": "불안정한",
@@ -4595,10 +4595,10 @@
     "word_id": "EN_A_0045",
     "prompt": "constant",
     "choices": [
-      "지속적인",
-      "여기다",
-      "관련된",
-      "다양한"
+      "이론",
+      "더 많은",
+      "불가능한",
+      "지속적인"
     ],
     "answer": "지속적인",
     "meaning": "지속적인",
@@ -4609,10 +4609,10 @@
     "word_id": "EN_A_0045",
     "prompt": "지속적인",
     "choices": [
+      "herself",
+      "collective",
       "constant",
-      "population",
-      "impact",
-      "carefully"
+      "evidence"
     ],
     "answer": "constant",
     "meaning": "지속적인",
@@ -4623,10 +4623,10 @@
     "word_id": "EN_A_0046",
     "prompt": "temporary",
     "choices": [
-      "일시적인",
-      "함께",
-      "적합한",
-      "쉽게"
+      "가능성이 높은",
+      "선택",
+      "어디든지",
+      "일시적인"
     ],
     "answer": "일시적인",
     "meaning": "일시적인",
@@ -4637,10 +4637,10 @@
     "word_id": "EN_A_0046",
     "prompt": "일시적인",
     "choices": [
-      "every",
-      "improve",
       "temporary",
-      "this"
+      "everywhere",
+      "value",
+      "social"
     ],
     "answer": "temporary",
     "meaning": "일시적인",
@@ -4652,9 +4652,9 @@
     "prompt": "permanent",
     "choices": [
       "영구적인",
-      "도움이 되는",
-      "저기",
-      "부정적인"
+      "더 많은",
+      "개선하다",
+      "반대하다"
     ],
     "answer": "영구적인",
     "meaning": "영구적인",
@@ -4665,10 +4665,10 @@
     "word_id": "EN_A_0047",
     "prompt": "영구적인",
     "choices": [
+      "choice",
       "permanent",
-      "mostly",
-      "generation",
-      "every"
+      "so",
+      "system"
     ],
     "answer": "permanent",
     "meaning": "영구적인",
@@ -4679,10 +4679,10 @@
     "word_id": "EN_A_0048",
     "prompt": "rapid",
     "choices": [
-      "어떤 것",
-      "빠른",
-      "긍정적인",
-      "기준"
+      "완전히",
+      "구체적인",
+      "반면에",
+      "빠른"
     ],
     "answer": "빠른",
     "meaning": "빠른",
@@ -4693,10 +4693,10 @@
     "word_id": "EN_A_0048",
     "prompt": "빠른",
     "choices": [
-      "rapid",
-      "challenge",
+      "what",
       "deal",
-      "affect"
+      "rapid",
+      "this"
     ],
     "answer": "rapid",
     "meaning": "빠른",
@@ -4707,10 +4707,10 @@
     "word_id": "EN_A_0049",
     "prompt": "slow",
     "choices": [
-      "결코 ~않다",
-      "경향",
-      "어디에나",
-      "느린"
+      "문제",
+      "느린",
+      "집단의",
+      "관련시키다"
     ],
     "answer": "느린",
     "meaning": "느린",
@@ -4722,9 +4722,9 @@
     "prompt": "느린",
     "choices": [
       "slow",
-      "harmful",
-      "behavior",
-      "risk"
+      "value",
+      "ourselves",
+      "or"
     ],
     "answer": "slow",
     "meaning": "느린",
@@ -4735,10 +4735,10 @@
     "word_id": "EN_A_0050",
     "prompt": "recent",
     "choices": [
-      "같은",
       "최근의",
-      "그 자신",
-      "설명하다"
+      "~후에",
+      "도움이 되는",
+      "생산하다"
     ],
     "answer": "최근의",
     "meaning": "최근의",
@@ -4749,10 +4749,10 @@
     "word_id": "EN_A_0050",
     "prompt": "최근의",
     "choices": [
-      "appropriate",
-      "argue",
-      "range",
-      "recent"
+      "recent",
+      "rather",
+      "even",
+      "whenever"
     ],
     "answer": "recent",
     "meaning": "최근의",
@@ -4763,10 +4763,10 @@
     "word_id": "EN_A_0051",
     "prompt": "modern",
     "choices": [
+      "해로운",
       "현대의",
-      "분석",
-      "해석하다",
-      "이미"
+      "이것들",
+      "중요한"
     ],
     "answer": "현대의",
     "meaning": "현대의",
@@ -4777,9 +4777,9 @@
     "word_id": "EN_A_0051",
     "prompt": "현대의",
     "choices": [
-      "obviously",
-      "therefore",
-      "indirectly",
+      "economic",
+      "analysis",
+      "concept",
       "modern"
     ],
     "answer": "modern",
@@ -4791,10 +4791,10 @@
     "word_id": "EN_A_0052",
     "prompt": "traditional",
     "choices": [
-      "성공하다",
-      "기능",
+      "~할 때마다",
+      "창조하다",
       "전통적인",
-      "일반적인"
+      "수반하다"
     ],
     "answer": "전통적인",
     "meaning": "전통적인",
@@ -4805,10 +4805,10 @@
     "word_id": "EN_A_0052",
     "prompt": "전통적인",
     "choices": [
-      "essential",
-      "that",
       "traditional",
-      "temporary"
+      "manage",
+      "if",
+      "impossible"
     ],
     "answer": "traditional",
     "meaning": "전통적인",
@@ -4819,10 +4819,10 @@
     "word_id": "EN_A_0053",
     "prompt": "social",
     "choices": [
+      "막다",
+      "설명하다",
       "사회적인",
-      "빠른",
-      "그러므로",
-      "~전에"
+      "방법"
     ],
     "answer": "사회적인",
     "meaning": "사회적인",
@@ -4833,10 +4833,10 @@
     "word_id": "EN_A_0053",
     "prompt": "사회적인",
     "choices": [
-      "too",
       "social",
-      "if",
-      "more"
+      "soon",
+      "harmful",
+      "research"
     ],
     "answer": "social",
     "meaning": "사회적인",
@@ -4848,9 +4848,9 @@
     "prompt": "economic",
     "choices": [
       "경제의",
-      "무언가",
-      "그러므로",
-      "관련 있는"
+      "단지",
+      "누구",
+      "한 번"
     ],
     "answer": "경제의",
     "meaning": "경제의",
@@ -4861,10 +4861,10 @@
     "word_id": "EN_A_0054",
     "prompt": "경제의",
     "choices": [
-      "never",
-      "modern",
-      "some",
-      "economic"
+      "generally",
+      "economic",
+      "scale",
+      "sometimes"
     ],
     "answer": "economic",
     "meaning": "경제의",
@@ -4875,9 +4875,9 @@
     "word_id": "EN_A_0055",
     "prompt": "cultural",
     "choices": [
-      "적응하다",
-      "비슷한",
-      "의존하다",
+      "이것들",
+      "성공하다",
+      "약간",
       "문화의"
     ],
     "answer": "문화의",
@@ -4889,10 +4889,10 @@
     "word_id": "EN_A_0055",
     "prompt": "문화의",
     "choices": [
-      "value",
-      "increase",
       "cultural",
-      "unstable"
+      "issue",
+      "suggest",
+      "herself"
     ],
     "answer": "cultural",
     "meaning": "문화의",
@@ -4903,10 +4903,10 @@
     "word_id": "EN_A_0056",
     "prompt": "environmental",
     "choices": [
-      "실패하다",
-      "약간",
+      "깨닫다",
+      "고려하다",
       "환경의",
-      "환경"
+      "그것 자체"
     ],
     "answer": "환경의",
     "meaning": "환경의",
@@ -4917,10 +4917,10 @@
     "word_id": "EN_A_0056",
     "prompt": "환경의",
     "choices": [
-      "environmental",
-      "contain",
-      "economic",
-      "what"
+      "process",
+      "even though",
+      "easily",
+      "environmental"
     ],
     "answer": "environmental",
     "meaning": "환경의",
@@ -4931,10 +4931,10 @@
     "word_id": "EN_A_0057",
     "prompt": "individual",
     "choices": [
+      "제한된",
+      "심지어",
       "개인의",
-      "중요한",
-      "제공하다",
-      "집중하다"
+      "일반적으로"
     ],
     "answer": "개인의",
     "meaning": "개인의",
@@ -4945,10 +4945,10 @@
     "word_id": "EN_A_0057",
     "prompt": "개인의",
     "choices": [
-      "slightly",
-      "rapid",
-      "challenge",
-      "individual"
+      "individual",
+      "rely",
+      "some",
+      "clearly"
     ],
     "answer": "individual",
     "meaning": "개인의",
@@ -4959,10 +4959,10 @@
     "word_id": "EN_A_0058",
     "prompt": "collective",
     "choices": [
-      "일시적인",
-      "그리고",
-      "집단의",
-      "분배"
+      "대신에",
+      "분배",
+      "태도",
+      "집단의"
     ],
     "answer": "집단의",
     "meaning": "집단의",
@@ -4973,10 +4973,10 @@
     "word_id": "EN_A_0058",
     "prompt": "집단의",
     "choices": [
-      "no one",
-      "more",
+      "complex",
       "collective",
-      "little"
+      "always",
+      "react"
     ],
     "answer": "collective",
     "meaning": "집단의",
@@ -4988,9 +4988,9 @@
     "prompt": "global",
     "choices": [
       "세계적인",
-      "그렇지 않으면",
-      "중대한",
-      "인식하다"
+      "모든",
+      "반면에",
+      "중요한"
     ],
     "answer": "세계적인",
     "meaning": "세계적인",
@@ -5001,10 +5001,10 @@
     "word_id": "EN_A_0059",
     "prompt": "세계적인",
     "choices": [
-      "benefit",
       "global",
-      "accomplish",
-      "significant"
+      "useful",
+      "even though",
+      "argue"
     ],
     "answer": "global",
     "meaning": "세계적인",
@@ -5015,10 +5015,10 @@
     "word_id": "EN_A_0060",
     "prompt": "local",
     "choices": [
-      "너 자신",
-      "모두",
+      "역할",
+      "집단의",
       "지역의",
-      "역할"
+      "영구적인"
     ],
     "answer": "지역의",
     "meaning": "지역의",
@@ -5029,10 +5029,10 @@
     "word_id": "EN_A_0060",
     "prompt": "지역의",
     "choices": [
-      "then",
-      "positive",
+      "method",
+      "little",
       "local",
-      "affect"
+      "anyone"
     ],
     "answer": "local",
     "meaning": "지역의",
@@ -5043,10 +5043,10 @@
     "word_id": "EN_AD_0001",
     "prompt": "very",
     "choices": [
-      "모든 것",
-      "영향력",
       "매우",
-      "누군가"
+      "이미",
+      "한계",
+      "안정적인"
     ],
     "answer": "매우",
     "meaning": "매우",
@@ -5057,10 +5057,10 @@
     "word_id": "EN_AD_0001",
     "prompt": "매우",
     "choices": [
-      "emphasize",
-      "require",
-      "efficient",
-      "very"
+      "very",
+      "critical",
+      "react",
+      "evidence"
     ],
     "answer": "very",
     "meaning": "매우",
@@ -5071,10 +5071,10 @@
     "word_id": "EN_AD_0002",
     "prompt": "too",
     "choices": [
-      "~할 때마다",
-      "다시",
-      "필수적인",
-      "너무"
+      "관련된",
+      "너무",
+      "그러한",
+      "자원"
     ],
     "answer": "너무",
     "meaning": "너무",
@@ -5085,10 +5085,10 @@
     "word_id": "EN_AD_0002",
     "prompt": "너무",
     "choices": [
-      "always",
+      "necessary",
+      "research",
       "too",
-      "choice",
-      "many"
+      "distribution"
     ],
     "answer": "too",
     "meaning": "너무",
@@ -5099,10 +5099,10 @@
     "word_id": "EN_AD_0003",
     "prompt": "quite",
     "choices": [
-      "꽤",
-      "이끌다",
-      "천천히",
-      "비록 ~일지라도"
+      "관계",
+      "정의하다",
+      "한계",
+      "꽤"
     ],
     "answer": "꽤",
     "meaning": "꽤",
@@ -5113,10 +5113,10 @@
     "word_id": "EN_AD_0003",
     "prompt": "꽤",
     "choices": [
-      "quite",
-      "hardly",
-      "communication",
-      "whereas"
+      "obviously",
+      "certain",
+      "society",
+      "quite"
     ],
     "answer": "quite",
     "meaning": "꽤",
@@ -5127,10 +5127,10 @@
     "word_id": "EN_AD_0004",
     "prompt": "rather",
     "choices": [
+      "분명한",
       "꽤",
-      "공동체",
-      "누군가",
-      "처리하다"
+      "개선하다",
+      "증가하다"
     ],
     "answer": "꽤",
     "meaning": "꽤",
@@ -5141,10 +5141,10 @@
     "word_id": "EN_AD_0004",
     "prompt": "꽤",
     "choices": [
-      "what",
+      "decision",
       "rather",
-      "because",
-      "factor"
+      "produce",
+      "develop"
     ],
     "answer": "rather",
     "meaning": "꽤",
@@ -5155,10 +5155,10 @@
     "word_id": "EN_AD_0005",
     "prompt": "almost",
     "choices": [
-      "영향력",
-      "거의",
-      "영구적인",
-      "다시"
+      "일반적으로",
+      "일반적인",
+      "나 자신",
+      "거의"
     ],
     "answer": "거의",
     "meaning": "거의",
@@ -5169,10 +5169,10 @@
     "word_id": "EN_AD_0005",
     "prompt": "거의",
     "choices": [
-      "neither",
-      "resource",
-      "generally",
-      "almost"
+      "almost",
+      "rarely",
+      "clear",
+      "cause"
     ],
     "answer": "almost",
     "meaning": "거의",
@@ -5183,10 +5183,10 @@
     "word_id": "EN_AD_0006",
     "prompt": "nearly",
     "choices": [
-      "도움이 되는",
-      "무제한의",
-      "대부분",
-      "거의"
+      "거의",
+      "반응하다",
+      "우리 자신들",
+      "불가능한"
     ],
     "answer": "거의",
     "meaning": "거의",
@@ -5197,9 +5197,9 @@
     "word_id": "EN_AD_0006",
     "prompt": "거의",
     "choices": [
-      "mostly",
-      "describe",
-      "common",
+      "before",
+      "uncertain",
+      "analyze",
       "nearly"
     ],
     "answer": "nearly",
@@ -5211,10 +5211,10 @@
     "word_id": "EN_AD_0007",
     "prompt": "just",
     "choices": [
+      "연구",
+      "약간",
       "단지",
-      "특히",
-      "기능",
-      "경향"
+      "함께"
     ],
     "answer": "단지",
     "meaning": "단지",
@@ -5225,9 +5225,9 @@
     "word_id": "EN_AD_0007",
     "prompt": "단지",
     "choices": [
-      "efficient",
-      "limited",
-      "obvious",
+      "simple",
+      "significant",
+      "effective",
       "just"
     ],
     "answer": "just",
@@ -5239,10 +5239,10 @@
     "word_id": "EN_AD_0008",
     "prompt": "only",
     "choices": [
-      "사회",
-      "지속적인",
-      "가치",
-      "오직"
+      "오직",
+      "야기하다",
+      "반면에",
+      "태도"
     ],
     "answer": "오직",
     "meaning": "오직",
@@ -5253,10 +5253,10 @@
     "word_id": "EN_AD_0008",
     "prompt": "오직",
     "choices": [
-      "only",
-      "very",
-      "myself",
-      "everything"
+      "general",
+      "argument",
+      "permanent",
+      "only"
     ],
     "answer": "only",
     "meaning": "오직",
@@ -5267,10 +5267,10 @@
     "word_id": "EN_AD_0009",
     "prompt": "even",
     "choices": [
-      "역할",
       "심지어",
-      "필요한",
-      "대신에"
+      "연결하다",
+      "아무것도 ~않다",
+      "이것"
     ],
     "answer": "심지어",
     "meaning": "심지어",
@@ -5281,10 +5281,10 @@
     "word_id": "EN_AD_0009",
     "prompt": "심지어",
     "choices": [
-      "which",
-      "even",
-      "power",
-      "allow"
+      "yet",
+      "system",
+      "carefully",
+      "even"
     ],
     "answer": "even",
     "meaning": "심지어",
@@ -5295,10 +5295,10 @@
     "word_id": "EN_AD_0010",
     "prompt": "still",
     "choices": [
-      "세대",
-      "결과",
+      "그들 자신",
       "여전히",
-      "구조"
+      "효과적인",
+      "~전에"
     ],
     "answer": "여전히",
     "meaning": "여전히",
@@ -5309,10 +5309,10 @@
     "word_id": "EN_AD_0010",
     "prompt": "여전히",
     "choices": [
-      "essential",
-      "major",
       "still",
-      "define"
+      "before",
+      "form",
+      "reduce"
     ],
     "answer": "still",
     "meaning": "여전히",
@@ -5324,9 +5324,9 @@
     "prompt": "already",
     "choices": [
       "이미",
-      "처리하다",
-      "~할 때마다",
-      "곧"
+      "규모",
+      "일반적으로",
+      "또는"
     ],
     "answer": "이미",
     "meaning": "이미",
@@ -5337,9 +5337,9 @@
     "word_id": "EN_AD_0011",
     "prompt": "이미",
     "choices": [
-      "method",
-      "too",
-      "compare",
+      "interpret",
+      "nothing",
+      "until",
       "already"
     ],
     "answer": "already",
@@ -5351,10 +5351,10 @@
     "word_id": "EN_AD_0012",
     "prompt": "yet",
     "choices": [
-      "아직",
-      "오직",
-      "일부",
-      "거의"
+      "공동체",
+      "그러한",
+      "누구",
+      "아직"
     ],
     "answer": "아직",
     "meaning": "아직",
@@ -5365,10 +5365,10 @@
     "word_id": "EN_AD_0012",
     "prompt": "아직",
     "choices": [
-      "impossible",
       "yet",
-      "consider",
-      "that"
+      "herself",
+      "especially",
+      "oppose"
     ],
     "answer": "yet",
     "meaning": "아직",
@@ -5379,10 +5379,10 @@
     "word_id": "EN_AD_0013",
     "prompt": "soon",
     "choices": [
+      "태도",
       "곧",
-      "다른",
-      "개념",
-      "집중하다"
+      "논쟁",
+      "변화시키다"
     ],
     "answer": "곧",
     "meaning": "곧",
@@ -5393,10 +5393,10 @@
     "word_id": "EN_AD_0013",
     "prompt": "곧",
     "choices": [
-      "complex",
-      "such",
-      "soon",
-      "but"
+      "connect",
+      "hardly",
+      "likely",
+      "soon"
     ],
     "answer": "soon",
     "meaning": "곧",
@@ -5407,10 +5407,10 @@
     "word_id": "EN_AD_0014",
     "prompt": "later",
     "choices": [
-      "나중에",
+      "중요한",
       "가능성이 낮은",
-      "중대한",
-      "적절한"
+      "나중에",
+      "성취하다"
     ],
     "answer": "나중에",
     "meaning": "나중에",
@@ -5421,9 +5421,9 @@
     "word_id": "EN_AD_0014",
     "prompt": "나중에",
     "choices": [
-      "barely",
-      "affect",
-      "consider",
+      "easy",
+      "range",
+      "permanent",
       "later"
     ],
     "answer": "later",
@@ -5435,10 +5435,10 @@
     "word_id": "EN_AD_0015",
     "prompt": "now",
     "choices": [
-      "보통",
-      "~처럼",
-      "지금",
-      "선택"
+      "흔한",
+      "여기다",
+      "그들 자신",
+      "지금"
     ],
     "answer": "지금",
     "meaning": "지금",
@@ -5449,9 +5449,9 @@
     "word_id": "EN_AD_0015",
     "prompt": "지금",
     "choices": [
-      "again",
-      "require",
-      "effect",
+      "usually",
+      "adapt",
+      "recent",
       "now"
     ],
     "answer": "now",
@@ -5463,10 +5463,10 @@
     "word_id": "EN_AD_0016",
     "prompt": "then",
     "choices": [
-      "분석하다",
       "그때",
-      "원칙",
-      "너 자신"
+      "이론",
+      "부",
+      "조심스럽게"
     ],
     "answer": "그때",
     "meaning": "그때",
@@ -5477,10 +5477,10 @@
     "word_id": "EN_AD_0016",
     "prompt": "그때",
     "choices": [
-      "improve",
-      "clearly",
+      "limited",
       "then",
-      "as"
+      "relevant",
+      "little"
     ],
     "answer": "then",
     "meaning": "그때",
@@ -5491,10 +5491,10 @@
     "word_id": "EN_AD_0017",
     "prompt": "always",
     "choices": [
-      "꽤",
-      "항상",
-      "어려운",
-      "불가능한"
+      "주로",
+      "조절하다",
+      "하지만",
+      "항상"
     ],
     "answer": "항상",
     "meaning": "항상",
@@ -5505,9 +5505,9 @@
     "word_id": "EN_AD_0017",
     "prompt": "항상",
     "choices": [
-      "maintain",
-      "minor",
-      "uncertain",
+      "react",
+      "develop",
+      "available",
       "always"
     ],
     "answer": "always",
@@ -5519,10 +5519,10 @@
     "word_id": "EN_AD_0018",
     "prompt": "usually",
     "choices": [
-      "제공하다",
       "보통",
-      "비슷한",
-      "어디에나"
+      "~할 때마다",
+      "현대의",
+      "과정"
     ],
     "answer": "보통",
     "meaning": "보통",
@@ -5533,10 +5533,10 @@
     "word_id": "EN_AD_0018",
     "prompt": "보통",
     "choices": [
-      "prevent",
-      "understand",
-      "as",
-      "usually"
+      "usually",
+      "improve",
+      "when",
+      "everywhere"
     ],
     "answer": "usually",
     "meaning": "보통",
@@ -5547,10 +5547,10 @@
     "word_id": "EN_AD_0019",
     "prompt": "often",
     "choices": [
+      "설명하다",
+      "분명한",
       "자주",
-      "수반하다",
-      "반면에",
-      "분명히"
+      "나중에"
     ],
     "answer": "자주",
     "meaning": "자주",
@@ -5561,10 +5561,10 @@
     "word_id": "EN_AD_0019",
     "prompt": "자주",
     "choices": [
-      "modern",
+      "again",
+      "population",
       "often",
-      "necessary",
-      "therefore"
+      "opportunity"
     ],
     "answer": "often",
     "meaning": "자주",
@@ -5575,10 +5575,10 @@
     "word_id": "EN_AD_0020",
     "prompt": "sometimes",
     "choices": [
-      "환경의",
-      "가끔",
-      "완전히",
-      "그리고"
+      "자원",
+      "강조하다",
+      "구조",
+      "가끔"
     ],
     "answer": "가끔",
     "meaning": "가끔",
@@ -5589,10 +5589,10 @@
     "word_id": "EN_AD_0020",
     "prompt": "가끔",
     "choices": [
+      "usually",
+      "constant",
       "sometimes",
-      "easy",
-      "common",
-      "which"
+      "communication"
     ],
     "answer": "sometimes",
     "meaning": "가끔",
@@ -5603,9 +5603,9 @@
     "word_id": "EN_AD_0021",
     "prompt": "rarely",
     "choices": [
-      "주로",
-      "자주",
-      "관계",
+      "야기하다",
+      "매우",
+      "구체적인",
       "드물게"
     ],
     "answer": "드물게",
@@ -5617,10 +5617,10 @@
     "word_id": "EN_AD_0021",
     "prompt": "드물게",
     "choices": [
-      "environmental",
-      "argue",
-      "whenever",
-      "rarely"
+      "no one",
+      "complex",
+      "rarely",
+      "involve"
     ],
     "answer": "rarely",
     "meaning": "드물게",
@@ -5631,10 +5631,10 @@
     "word_id": "EN_AD_0022",
     "prompt": "never",
     "choices": [
-      "너무",
-      "약간",
+      "가능한",
+      "확실한",
       "결코 ~않다",
-      "함께"
+      "이것들"
     ],
     "answer": "결코 ~않다",
     "meaning": "결코 ~않다",
@@ -5645,10 +5645,10 @@
     "word_id": "EN_AD_0022",
     "prompt": "결코 ~않다",
     "choices": [
-      "neither",
-      "traditional",
       "never",
-      "there"
+      "effect",
+      "already",
+      "itself"
     ],
     "answer": "never",
     "meaning": "결코 ~않다",
@@ -5659,10 +5659,10 @@
     "word_id": "EN_AD_0023",
     "prompt": "again",
     "choices": [
-      "다시",
-      "접근법",
-      "비슷한",
-      "정의하다"
+      "저것들",
+      "의존하다",
+      "지속적인",
+      "다시"
     ],
     "answer": "다시",
     "meaning": "다시",
@@ -5673,10 +5673,10 @@
     "word_id": "EN_AD_0023",
     "prompt": "다시",
     "choices": [
-      "challenge",
-      "simple",
-      "nothing",
-      "again"
+      "again",
+      "only",
+      "maintain",
+      "emphasize"
     ],
     "answer": "again",
     "meaning": "다시",
@@ -5687,10 +5687,10 @@
     "word_id": "EN_AD_0024",
     "prompt": "once",
     "choices": [
+      "너 자신",
       "한 번",
-      "영구적인",
-      "가장 많은",
-      "도전"
+      "환경",
+      "이것들"
     ],
     "answer": "한 번",
     "meaning": "한 번",
@@ -5701,10 +5701,10 @@
     "word_id": "EN_AD_0024",
     "prompt": "한 번",
     "choices": [
-      "manage",
-      "prevent",
       "once",
-      "everywhere"
+      "quickly",
+      "as",
+      "different"
     ],
     "answer": "once",
     "meaning": "한 번",
@@ -5715,10 +5715,10 @@
     "word_id": "EN_AD_0025",
     "prompt": "twice",
     "choices": [
-      "두 번",
-      "둘 중 하나",
-      "대조하다",
-      "제공하다"
+      "도전",
+      "그 자신",
+      "유지하다",
+      "두 번"
     ],
     "answer": "두 번",
     "meaning": "두 번",
@@ -5729,10 +5729,10 @@
     "word_id": "EN_AD_0025",
     "prompt": "두 번",
     "choices": [
-      "available",
-      "never",
-      "suggest",
-      "twice"
+      "twice",
+      "much",
+      "even though",
+      "positive"
     ],
     "answer": "twice",
     "meaning": "두 번",
@@ -5743,10 +5743,10 @@
     "word_id": "EN_AD_0026",
     "prompt": "here",
     "choices": [
-      "누군가",
+      "행동",
+      "통제",
       "여기",
-      "그러므로",
-      "적합한"
+      "어떤 것"
     ],
     "answer": "여기",
     "meaning": "여기",
@@ -5757,10 +5757,10 @@
     "word_id": "EN_AD_0026",
     "prompt": "여기",
     "choices": [
-      "environment",
-      "here",
-      "common",
-      "soon"
+      "once",
+      "suggest",
+      "highlight",
+      "here"
     ],
     "answer": "here",
     "meaning": "여기",
@@ -5771,10 +5771,10 @@
     "word_id": "EN_AD_0027",
     "prompt": "there",
     "choices": [
-      "맥락",
-      "누구를",
-      "영향을 주다",
-      "저기"
+      "저기",
+      "단지",
+      "개선하다",
+      "대신에"
     ],
     "answer": "저기",
     "meaning": "저기",
@@ -5785,10 +5785,10 @@
     "word_id": "EN_AD_0027",
     "prompt": "저기",
     "choices": [
-      "certain",
+      "just",
       "there",
-      "society",
-      "here"
+      "concept",
+      "few"
     ],
     "answer": "there",
     "meaning": "저기",
@@ -5799,10 +5799,10 @@
     "word_id": "EN_AD_0028",
     "prompt": "everywhere",
     "choices": [
+      "나 자신",
+      "보통",
       "어디에나",
-      "일반적으로",
-      "따로",
-      "어딘가에"
+      "명확한"
     ],
     "answer": "어디에나",
     "meaning": "어디에나",
@@ -5813,10 +5813,10 @@
     "word_id": "EN_AD_0028",
     "prompt": "어디에나",
     "choices": [
-      "important",
-      "everywhere",
-      "varied",
-      "behavior"
+      "research",
+      "twice",
+      "effect",
+      "everywhere"
     ],
     "answer": "everywhere",
     "meaning": "어디에나",
@@ -5827,10 +5827,10 @@
     "word_id": "EN_AD_0029",
     "prompt": "somewhere",
     "choices": [
-      "이점",
+      "단순한",
+      "구체적인",
       "어딘가에",
-      "어디에나",
-      "관련된"
+      "연결하다"
     ],
     "answer": "어딘가에",
     "meaning": "어딘가에",
@@ -5841,10 +5841,10 @@
     "word_id": "EN_AD_0029",
     "prompt": "어딘가에",
     "choices": [
-      "approach",
       "somewhere",
-      "improve",
-      "carefully"
+      "than",
+      "various",
+      "relationship"
     ],
     "answer": "somewhere",
     "meaning": "어딘가에",
@@ -5855,10 +5855,10 @@
     "word_id": "EN_AD_0030",
     "prompt": "anywhere",
     "choices": [
-      "두 번",
-      "조심스럽게",
       "어디든지",
-      "어려운"
+      "명확한",
+      "항상",
+      "증가하다"
     ],
     "answer": "어디든지",
     "meaning": "어디든지",
@@ -5869,10 +5869,10 @@
     "word_id": "EN_AD_0030",
     "prompt": "어디든지",
     "choices": [
-      "varied",
-      "support",
+      "related",
+      "no one",
       "anywhere",
-      "relevant"
+      "analysis"
     ],
     "answer": "anywhere",
     "meaning": "어디든지",
@@ -5883,10 +5883,10 @@
     "word_id": "EN_AD_0031",
     "prompt": "clearly",
     "choices": [
-      "태도",
-      "영향을 미치다",
-      "~할 때마다",
-      "분명히"
+      "관련 있는",
+      "분명히",
+      "둘 다 ~아닌",
+      "가능한"
     ],
     "answer": "분명히",
     "meaning": "분명히",
@@ -5897,10 +5897,10 @@
     "word_id": "EN_AD_0031",
     "prompt": "분명히",
     "choices": [
-      "connect",
-      "nothing",
-      "relevant",
-      "clearly"
+      "community",
+      "everywhere",
+      "clearly",
+      "allow"
     ],
     "answer": "clearly",
     "meaning": "분명히",
@@ -5912,9 +5912,9 @@
     "prompt": "obviously",
     "choices": [
       "명백하게",
-      "다루다",
-      "가정하다",
-      "부정적인"
+      "생산하다",
+      "무언가",
+      "세계적인"
     ],
     "answer": "명백하게",
     "meaning": "명백하게",
@@ -5925,10 +5925,10 @@
     "word_id": "EN_AD_0032",
     "prompt": "명백하게",
     "choices": [
-      "neither",
-      "myself",
-      "obviously",
-      "if"
+      "mostly",
+      "which",
+      "likely",
+      "obviously"
     ],
     "answer": "obviously",
     "meaning": "명백하게",
@@ -5939,9 +5939,9 @@
     "word_id": "EN_AD_0033",
     "prompt": "actually",
     "choices": [
-      "저기",
-      "관계",
-      "단순한",
+      "연결하다",
+      "반응하다",
+      "일반적인",
       "사실은"
     ],
     "answer": "사실은",
@@ -5953,10 +5953,10 @@
     "word_id": "EN_AD_0033",
     "prompt": "사실은",
     "choices": [
-      "issue",
-      "different",
       "actually",
-      "control"
+      "certain",
+      "produce",
+      "slowly"
     ],
     "answer": "actually",
     "meaning": "사실은",
@@ -5967,10 +5967,10 @@
     "word_id": "EN_AD_0034",
     "prompt": "basically",
     "choices": [
-      "가치",
-      "대조하다",
-      "그러한",
-      "기본적으로"
+      "기본적으로",
+      "권위",
+      "책임",
+      "문제"
     ],
     "answer": "기본적으로",
     "meaning": "기본적으로",
@@ -5981,10 +5981,10 @@
     "word_id": "EN_AD_0034",
     "prompt": "기본적으로",
     "choices": [
-      "that",
-      "difficult",
+      "manage",
+      "itself",
       "basically",
-      "stable"
+      "negative"
     ],
     "answer": "basically",
     "meaning": "기본적으로",
@@ -5995,10 +5995,10 @@
     "word_id": "EN_AD_0035",
     "prompt": "generally",
     "choices": [
-      "주장하다",
       "일반적으로",
-      "접근",
-      "인구"
+      "연구",
+      "다양한",
+      "구조"
     ],
     "answer": "일반적으로",
     "meaning": "일반적으로",
@@ -6009,10 +6009,10 @@
     "word_id": "EN_AD_0035",
     "prompt": "일반적으로",
     "choices": [
-      "everywhere",
-      "generally",
-      "adapt",
-      "support"
+      "cause",
+      "prevent",
+      "result",
+      "generally"
     ],
     "answer": "generally",
     "meaning": "일반적으로",
@@ -6023,10 +6023,10 @@
     "word_id": "EN_AD_0036",
     "prompt": "normally",
     "choices": [
-      "저것들",
-      "통제",
-      "불안정한",
-      "보통"
+      "어딘가에",
+      "곧",
+      "보통",
+      "특히"
     ],
     "answer": "보통",
     "meaning": "보통",
@@ -6037,10 +6037,10 @@
     "word_id": "EN_AD_0036",
     "prompt": "보통",
     "choices": [
-      "normally",
-      "barely",
-      "lead",
-      "rapid"
+      "particularly",
+      "impossible",
+      "population",
+      "normally"
     ],
     "answer": "normally",
     "meaning": "보통",
@@ -6051,10 +6051,10 @@
     "word_id": "EN_AD_0037",
     "prompt": "especially",
     "choices": [
-      "관련된",
-      "성취하다",
-      "불확실한",
-      "특히"
+      "거의 없는 (가산)",
+      "해석하다",
+      "특히",
+      "도전"
     ],
     "answer": "특히",
     "meaning": "특히",
@@ -6065,10 +6065,10 @@
     "word_id": "EN_AD_0037",
     "prompt": "특히",
     "choices": [
-      "impact",
-      "now",
-      "mainly",
-      "especially"
+      "especially",
+      "anyone",
+      "someone",
+      "almost"
     ],
     "answer": "especially",
     "meaning": "특히",
@@ -6079,10 +6079,10 @@
     "word_id": "EN_AD_0038",
     "prompt": "particularly",
     "choices": [
-      "특히",
-      "의사소통",
-      "그러므로",
-      "분배"
+      "관련시키다",
+      "여기",
+      "거의 없는 (불가산)",
+      "특히"
     ],
     "answer": "특히",
     "meaning": "특히",
@@ -6094,9 +6094,9 @@
     "prompt": "특히",
     "choices": [
       "particularly",
-      "appropriate",
-      "especially",
-      "just"
+      "focus",
+      "whenever",
+      "value"
     ],
     "answer": "particularly",
     "meaning": "특히",
@@ -6107,10 +6107,10 @@
     "word_id": "EN_AD_0039",
     "prompt": "mainly",
     "choices": [
-      "태도",
-      "분배",
-      "주로",
-      "불확실한"
+      "일시적인",
+      "성취하다",
+      "이것들",
+      "주로"
     ],
     "answer": "주로",
     "meaning": "주로",
@@ -6121,10 +6121,10 @@
     "word_id": "EN_AD_0039",
     "prompt": "주로",
     "choices": [
+      "more",
       "mainly",
-      "solution",
-      "resource",
-      "oppose"
+      "collective",
+      "someone"
     ],
     "answer": "mainly",
     "meaning": "주로",
@@ -6135,10 +6135,10 @@
     "word_id": "EN_AD_0040",
     "prompt": "mostly",
     "choices": [
-      "비록 ~일지라도",
-      "분명한",
-      "아직",
-      "대부분"
+      "대부분",
+      "이끌다",
+      "요인",
+      "행동"
     ],
     "answer": "대부분",
     "meaning": "대부분",
@@ -6149,10 +6149,10 @@
     "word_id": "EN_AD_0040",
     "prompt": "대부분",
     "choices": [
-      "rely",
-      "totally",
-      "or",
-      "mostly"
+      "economic",
+      "mostly",
+      "theory",
+      "too"
     ],
     "answer": "mostly",
     "meaning": "대부분",
@@ -6163,10 +6163,10 @@
     "word_id": "EN_AD_0041",
     "prompt": "completely",
     "choices": [
-      "나중에",
+      "영향력",
       "완전히",
-      "맥락",
-      "제공하다"
+      "지지하다",
+      "더 많은"
     ],
     "answer": "완전히",
     "meaning": "완전히",
@@ -6177,10 +6177,10 @@
     "word_id": "EN_AD_0041",
     "prompt": "완전히",
     "choices": [
-      "standard",
-      "since",
-      "completely",
-      "something"
+      "debate",
+      "authority",
+      "approach",
+      "completely"
     ],
     "answer": "completely",
     "meaning": "완전히",
@@ -6191,10 +6191,10 @@
     "word_id": "EN_AD_0042",
     "prompt": "totally",
     "choices": [
+      "모든 것",
       "완전히",
-      "일시적인",
-      "문화",
-      "많은"
+      "성취하다",
+      "관계"
     ],
     "answer": "완전히",
     "meaning": "완전히",
@@ -6205,10 +6205,10 @@
     "word_id": "EN_AD_0042",
     "prompt": "완전히",
     "choices": [
-      "too",
-      "varied",
       "totally",
-      "approach"
+      "usually",
+      "herself",
+      "specific"
     ],
     "answer": "totally",
     "meaning": "완전히",
@@ -6219,10 +6219,10 @@
     "word_id": "EN_AD_0043",
     "prompt": "partly",
     "choices": [
-      "부분적으로",
-      "저기",
-      "대조하다",
-      "확실한"
+      "이론",
+      "반대하다",
+      "불가능한",
+      "부분적으로"
     ],
     "answer": "부분적으로",
     "meaning": "부분적으로",
@@ -6233,10 +6233,10 @@
     "word_id": "EN_AD_0043",
     "prompt": "부분적으로",
     "choices": [
-      "similar",
+      "that",
       "partly",
-      "value",
-      "treat"
+      "therefore",
+      "appropriate"
     ],
     "answer": "partly",
     "meaning": "부분적으로",
@@ -6247,10 +6247,10 @@
     "word_id": "EN_AD_0044",
     "prompt": "slightly",
     "choices": [
-      "이용 가능한",
-      "더 많은",
       "약간",
-      "어느 것"
+      "인구",
+      "환경",
+      "영향을 주다"
     ],
     "answer": "약간",
     "meaning": "약간",
@@ -6261,10 +6261,10 @@
     "word_id": "EN_AD_0044",
     "prompt": "약간",
     "choices": [
-      "similar",
-      "important",
-      "himself",
-      "slightly"
+      "constant",
+      "system",
+      "slightly",
+      "value"
     ],
     "answer": "slightly",
     "meaning": "약간",
@@ -6275,10 +6275,10 @@
     "word_id": "EN_AD_0045",
     "prompt": "seriously",
     "choices": [
-      "누구의",
-      "건설하다",
+      "너무",
+      "공동체",
       "심각하게",
-      "둘 다 ~아닌"
+      "설명하다"
     ],
     "answer": "심각하게",
     "meaning": "심각하게",
@@ -6289,10 +6289,10 @@
     "word_id": "EN_AD_0045",
     "prompt": "심각하게",
     "choices": [
+      "helpful",
       "seriously",
       "partly",
-      "possible",
-      "succeed"
+      "change"
     ],
     "answer": "seriously",
     "meaning": "심각하게",
@@ -6303,10 +6303,10 @@
     "word_id": "EN_AD_0046",
     "prompt": "strongly",
     "choices": [
-      "영구적인",
-      "도전",
-      "가능성이 높은",
-      "강하게"
+      "관계",
+      "강하게",
+      "어디든지",
+      "주장하다"
     ],
     "answer": "강하게",
     "meaning": "강하게",
@@ -6317,10 +6317,10 @@
     "word_id": "EN_AD_0046",
     "prompt": "강하게",
     "choices": [
-      "while",
-      "slightly",
-      "strongly",
-      "themselves"
+      "already",
+      "when",
+      "those",
+      "strongly"
     ],
     "answer": "strongly",
     "meaning": "강하게",
@@ -6331,10 +6331,10 @@
     "word_id": "EN_AD_0047",
     "prompt": "quickly",
     "choices": [
-      "환경의",
       "빠르게",
-      "대신에",
-      "~처럼"
+      "반면에",
+      "분명히",
+      "부"
     ],
     "answer": "빠르게",
     "meaning": "빠르게",
@@ -6345,10 +6345,10 @@
     "word_id": "EN_AD_0047",
     "prompt": "빠르게",
     "choices": [
+      "either",
       "quickly",
-      "claim",
-      "improve",
-      "negative"
+      "distribution",
+      "who"
     ],
     "answer": "quickly",
     "meaning": "빠르게",
@@ -6359,10 +6359,10 @@
     "word_id": "EN_AD_0048",
     "prompt": "slowly",
     "choices": [
-      "천천히",
-      "힘",
-      "다양한",
-      "많은"
+      "관련 있는",
+      "도움이 되는",
+      "성취하다",
+      "천천히"
     ],
     "answer": "천천히",
     "meaning": "천천히",
@@ -6373,10 +6373,10 @@
     "word_id": "EN_AD_0048",
     "prompt": "천천히",
     "choices": [
-      "separately",
+      "describe",
       "slowly",
-      "efficient",
-      "concept"
+      "strongly",
+      "highlight"
     ],
     "answer": "slowly",
     "meaning": "천천히",
@@ -6387,10 +6387,10 @@
     "word_id": "EN_AD_0049",
     "prompt": "carefully",
     "choices": [
-      "관련시키다",
-      "해결책",
+      "세대",
+      "야기하다",
       "조심스럽게",
-      "비슷한"
+      "그러한"
     ],
     "answer": "조심스럽게",
     "meaning": "조심스럽게",
@@ -6401,10 +6401,10 @@
     "word_id": "EN_AD_0049",
     "prompt": "조심스럽게",
     "choices": [
-      "support",
-      "cause",
-      "highlight",
-      "carefully"
+      "carefully",
+      "negative",
+      "value",
+      "constant"
     ],
     "answer": "carefully",
     "meaning": "조심스럽게",
@@ -6415,10 +6415,10 @@
     "word_id": "EN_AD_0050",
     "prompt": "easily",
     "choices": [
-      "쉽게",
-      "너 자신",
-      "이론",
-      "깨닫다"
+      "어려운",
+      "변화시키다",
+      "요구하다",
+      "쉽게"
     ],
     "answer": "쉽게",
     "meaning": "쉽게",
@@ -6429,10 +6429,10 @@
     "word_id": "EN_AD_0050",
     "prompt": "쉽게",
     "choices": [
-      "accomplish",
-      "issue",
+      "approach",
       "easily",
-      "there"
+      "claim",
+      "neither"
     ],
     "answer": "easily",
     "meaning": "쉽게",
@@ -6443,10 +6443,10 @@
     "word_id": "EN_AD_0051",
     "prompt": "hardly",
     "choices": [
-      "심각하게",
-      "영구적인",
-      "둘 다",
-      "거의 ~않다"
+      "거의 ~않다",
+      "거의 없는 (불가산)",
+      "해결책",
+      "대신에"
     ],
     "answer": "거의 ~않다",
     "meaning": "거의 ~않다",
@@ -6457,10 +6457,10 @@
     "word_id": "EN_AD_0051",
     "prompt": "거의 ~않다",
     "choices": [
+      "when",
       "hardly",
-      "little",
-      "never",
-      "neither"
+      "obviously",
+      "together"
     ],
     "answer": "hardly",
     "meaning": "거의 ~않다",
@@ -6471,10 +6471,10 @@
     "word_id": "EN_AD_0052",
     "prompt": "barely",
     "choices": [
-      "가능성이 높은",
-      "따로",
-      "가능성이 낮은",
-      "거의 ~않다"
+      "그들 자신",
+      "거의 ~않다",
+      "관리하다",
+      "힘"
     ],
     "answer": "거의 ~않다",
     "meaning": "거의 ~않다",
@@ -6485,10 +6485,10 @@
     "word_id": "EN_AD_0052",
     "prompt": "거의 ~않다",
     "choices": [
+      "necessary",
       "barely",
-      "limited",
-      "connect",
-      "whenever"
+      "react",
+      "normally"
     ],
     "answer": "barely",
     "meaning": "거의 ~않다",
@@ -6499,10 +6499,10 @@
     "word_id": "EN_AD_0053",
     "prompt": "directly",
     "choices": [
-      "필수적인",
+      "접근법",
       "직접적으로",
-      "접근 가능한",
-      "지지하다"
+      "영구적인",
+      "이해하다"
     ],
     "answer": "직접적으로",
     "meaning": "직접적으로",
@@ -6513,10 +6513,10 @@
     "word_id": "EN_AD_0053",
     "prompt": "직접적으로",
     "choices": [
-      "strongly",
-      "require",
-      "directly",
-      "useful"
+      "hardly",
+      "efficient",
+      "connect",
+      "directly"
     ],
     "answer": "directly",
     "meaning": "직접적으로",
@@ -6527,10 +6527,10 @@
     "word_id": "EN_AD_0054",
     "prompt": "indirectly",
     "choices": [
-      "빠른",
-      "부분적으로",
-      "적응하다",
-      "간접적으로"
+      "비록 ~일지라도",
+      "이해하다",
+      "간접적으로",
+      "원칙"
     ],
     "answer": "간접적으로",
     "meaning": "간접적으로",
@@ -6541,10 +6541,10 @@
     "word_id": "EN_AD_0054",
     "prompt": "간접적으로",
     "choices": [
-      "somewhere",
-      "distribution",
       "indirectly",
-      "themselves"
+      "define",
+      "modern",
+      "context"
     ],
     "answer": "indirectly",
     "meaning": "간접적으로",
@@ -6555,10 +6555,10 @@
     "word_id": "EN_AD_0055",
     "prompt": "together",
     "choices": [
-      "각각",
-      "증거",
-      "경향",
-      "함께"
+      "다양한",
+      "함께",
+      "성취하다",
+      "어딘가에"
     ],
     "answer": "함께",
     "meaning": "함께",
@@ -6569,10 +6569,10 @@
     "word_id": "EN_AD_0055",
     "prompt": "함께",
     "choices": [
-      "especially",
-      "role",
-      "issue",
-      "together"
+      "significant",
+      "together",
+      "this",
+      "communication"
     ],
     "answer": "together",
     "meaning": "함께",
@@ -6583,10 +6583,10 @@
     "word_id": "EN_AD_0056",
     "prompt": "separately",
     "choices": [
-      "결과",
+      "설명하다",
+      "기본적으로",
       "따로",
-      "창조하다",
-      "세대"
+      "안정적인"
     ],
     "answer": "따로",
     "meaning": "따로",
@@ -6597,10 +6597,10 @@
     "word_id": "EN_AD_0056",
     "prompt": "따로",
     "choices": [
-      "quite",
-      "suggest",
-      "negative",
-      "separately"
+      "separately",
+      "positive",
+      "influence",
+      "that"
     ],
     "answer": "separately",
     "meaning": "따로",
@@ -6611,10 +6611,10 @@
     "word_id": "EN_AD_0057",
     "prompt": "instead",
     "choices": [
-      "영향력",
-      "대신에",
-      "함께",
-      "~까지"
+      "곧",
+      "생산하다",
+      "중요한",
+      "대신에"
     ],
     "answer": "대신에",
     "meaning": "대신에",
@@ -6625,10 +6625,10 @@
     "word_id": "EN_AD_0057",
     "prompt": "대신에",
     "choices": [
-      "what",
-      "individual",
+      "herself",
       "instead",
-      "solution"
+      "important",
+      "slowly"
     ],
     "answer": "instead",
     "meaning": "대신에",
@@ -6639,10 +6639,10 @@
     "word_id": "EN_AD_0058",
     "prompt": "otherwise",
     "choices": [
-      "필요한",
-      "분명히",
-      "아무것도 ~않다",
-      "그렇지 않으면"
+      "그렇지 않으면",
+      "자원",
+      "~전에",
+      "어려운"
     ],
     "answer": "그렇지 않으면",
     "meaning": "그렇지 않으면",
@@ -6653,10 +6653,10 @@
     "word_id": "EN_AD_0058",
     "prompt": "그렇지 않으면",
     "choices": [
-      "itself",
-      "otherwise",
-      "slowly",
-      "produce"
+      "completely",
+      "those",
+      "modern",
+      "otherwise"
     ],
     "answer": "otherwise",
     "meaning": "그렇지 않으면",
@@ -6667,10 +6667,10 @@
     "word_id": "EN_AD_0059",
     "prompt": "therefore",
     "choices": [
-      "집중하다",
-      "제한된",
+      "어려운",
+      "곧",
       "그러므로",
-      "두 번"
+      "천천히"
     ],
     "answer": "그러므로",
     "meaning": "그러므로",
@@ -6681,10 +6681,10 @@
     "word_id": "EN_AD_0059",
     "prompt": "그러므로",
     "choices": [
-      "anyone",
       "therefore",
-      "standard",
-      "itself"
+      "analyze",
+      "slowly",
+      "easy"
     ],
     "answer": "therefore",
     "meaning": "그러므로",
@@ -6695,10 +6695,10 @@
     "word_id": "EN_AD_0060",
     "prompt": "however",
     "choices": [
-      "줄이다",
+      "가능성이 낮은",
       "하지만",
-      "유용한",
-      "~전에"
+      "비교하다",
+      "주요한"
     ],
     "answer": "하지만",
     "meaning": "하지만",
@@ -6709,10 +6709,10 @@
     "word_id": "EN_AD_0060",
     "prompt": "하지만",
     "choices": [
-      "however",
-      "relationship",
-      "everyone",
-      "recognize"
+      "form",
+      "available",
+      "affect",
+      "however"
     ],
     "answer": "however",
     "meaning": "하지만",
@@ -6723,10 +6723,10 @@
     "word_id": "EN_E_0001",
     "prompt": "and",
     "choices": [
-      "부정적인",
+      "누구든지",
+      "그 자신",
       "그리고",
-      "다시",
-      "거의 없는 (불가산)"
+      "누구를"
     ],
     "answer": "그리고",
     "meaning": "그리고",
@@ -6737,10 +6737,10 @@
     "word_id": "EN_E_0001",
     "prompt": "그리고",
     "choices": [
-      "range",
-      "oppose",
-      "wealth",
-      "and"
+      "and",
+      "specific",
+      "basically",
+      "manage"
     ],
     "answer": "and",
     "meaning": "그리고",
@@ -6751,10 +6751,10 @@
     "word_id": "EN_E_0002",
     "prompt": "but",
     "choices": [
+      "효율적인",
+      "해석하다",
       "하지만",
-      "생산하다",
-      "거의",
-      "가능성이 높은"
+      "누구의"
     ],
     "answer": "하지만",
     "meaning": "하지만",
@@ -6765,10 +6765,10 @@
     "word_id": "EN_E_0002",
     "prompt": "하지만",
     "choices": [
-      "principle",
-      "but",
-      "whose",
-      "relationship"
+      "clear",
+      "focus",
+      "somewhere",
+      "but"
     ],
     "answer": "but",
     "meaning": "하지만",
@@ -6779,10 +6779,10 @@
     "word_id": "EN_E_0003",
     "prompt": "or",
     "choices": [
-      "일부",
-      "일반적으로",
-      "또는",
-      "인구"
+      "부정적인",
+      "~처럼",
+      "여기",
+      "또는"
     ],
     "answer": "또는",
     "meaning": "또는",
@@ -6793,10 +6793,10 @@
     "word_id": "EN_E_0003",
     "prompt": "또는",
     "choices": [
-      "suggest",
-      "what",
+      "carefully",
+      "indirectly",
       "or",
-      "whereas"
+      "develop"
     ],
     "answer": "or",
     "meaning": "또는",
@@ -6807,10 +6807,10 @@
     "word_id": "EN_E_0004",
     "prompt": "so",
     "choices": [
-      "비교하다",
-      "빠른",
-      "대신에",
-      "그래서"
+      "모든 것",
+      "또는",
+      "그래서",
+      "제안하다"
     ],
     "answer": "그래서",
     "meaning": "그래서",
@@ -6821,10 +6821,10 @@
     "word_id": "EN_E_0004",
     "prompt": "그래서",
     "choices": [
-      "limited",
-      "particularly",
-      "recent",
-      "so"
+      "principle",
+      "so",
+      "value",
+      "role"
     ],
     "answer": "so",
     "meaning": "그래서",
@@ -6835,10 +6835,10 @@
     "word_id": "EN_E_0005",
     "prompt": "because",
     "choices": [
-      "분명한",
-      "지속적인",
-      "체계",
-      "왜냐하면"
+      "이것",
+      "누군가",
+      "왜냐하면",
+      "조절하다"
     ],
     "answer": "왜냐하면",
     "meaning": "왜냐하면",
@@ -6849,10 +6849,10 @@
     "word_id": "EN_E_0005",
     "prompt": "왜냐하면",
     "choices": [
-      "now",
-      "because",
-      "uncertain",
-      "claim"
+      "contain",
+      "slightly",
+      "issue",
+      "because"
     ],
     "answer": "because",
     "meaning": "왜냐하면",
@@ -6863,10 +6863,10 @@
     "word_id": "EN_E_0006",
     "prompt": "although",
     "choices": [
-      "명백하게",
-      "관련된",
-      "그것",
-      "비록 ~일지라도"
+      "대신에",
+      "비록 ~일지라도",
+      "나중에",
+      "우리 자신들"
     ],
     "answer": "비록 ~일지라도",
     "meaning": "비록 ~일지라도",
@@ -6877,10 +6877,10 @@
     "word_id": "EN_E_0006",
     "prompt": "비록 ~일지라도",
     "choices": [
+      "claim",
       "although",
-      "emphasize",
-      "complex",
-      "generation"
+      "everyone",
+      "and"
     ],
     "answer": "although",
     "meaning": "비록 ~일지라도",
@@ -6891,10 +6891,10 @@
     "word_id": "EN_E_0007",
     "prompt": "though",
     "choices": [
-      "심지어",
-      "주장하다",
-      "깨닫다",
-      "비록 ~일지라도"
+      "부정적인",
+      "비록 ~일지라도",
+      "생산하다",
+      "거의"
     ],
     "answer": "비록 ~일지라도",
     "meaning": "비록 ~일지라도",
@@ -6905,10 +6905,10 @@
     "word_id": "EN_E_0007",
     "prompt": "비록 ~일지라도",
     "choices": [
+      "reduce",
       "though",
-      "rapid",
-      "trend",
-      "prevent"
+      "accessible",
+      "those"
     ],
     "answer": "though",
     "meaning": "비록 ~일지라도",
@@ -6919,10 +6919,10 @@
     "word_id": "EN_E_0008",
     "prompt": "even though",
     "choices": [
-      "관련 있는",
-      "적합한",
-      "비록 ~일지라도",
-      "유용한"
+      "분석",
+      "지역의",
+      "요인",
+      "비록 ~일지라도"
     ],
     "answer": "비록 ~일지라도",
     "meaning": "비록 ~일지라도",
@@ -6933,10 +6933,10 @@
     "word_id": "EN_E_0008",
     "prompt": "비록 ~일지라도",
     "choices": [
-      "control",
-      "many",
       "even though",
-      "very"
+      "respond",
+      "whenever",
+      "cause"
     ],
     "answer": "even though",
     "meaning": "비록 ~일지라도",
@@ -6947,10 +6947,10 @@
     "word_id": "EN_E_0009",
     "prompt": "while",
     "choices": [
-      "그리고",
-      "간접적으로",
       "~하는 동안",
-      "~전에"
+      "결과를 낳다",
+      "그들 자신",
+      "누구를"
     ],
     "answer": "~하는 동안",
     "meaning": "~하는 동안",
@@ -6962,9 +6962,9 @@
     "prompt": "~하는 동안",
     "choices": [
       "while",
-      "environment",
-      "understand",
-      "contrast"
+      "twice",
+      "function",
+      "unless"
     ],
     "answer": "while",
     "meaning": "~하는 동안",
@@ -6975,9 +6975,9 @@
     "word_id": "EN_E_0010",
     "prompt": "whereas",
     "choices": [
-      "어느 것",
-      "왜냐하면",
-      "범위",
+      "환경의",
+      "~까지",
+      "아무것도 ~않다",
       "반면에"
     ],
     "answer": "반면에",
@@ -6989,10 +6989,10 @@
     "word_id": "EN_E_0010",
     "prompt": "반면에",
     "choices": [
-      "something",
-      "however",
+      "complex",
       "whereas",
-      "method"
+      "handle",
+      "slightly"
     ],
     "answer": "whereas",
     "meaning": "반면에",
@@ -7003,9 +7003,9 @@
     "word_id": "EN_E_0011",
     "prompt": "if",
     "choices": [
-      "저것",
-      "설명하다",
-      "누구",
+      "너무",
+      "도움이 되는",
+      "증가하다",
       "만약 ~라면"
     ],
     "answer": "만약 ~라면",
@@ -7017,10 +7017,10 @@
     "word_id": "EN_E_0011",
     "prompt": "만약 ~라면",
     "choices": [
-      "produce",
-      "minor",
+      "rarely",
       "if",
-      "debate"
+      "adjust",
+      "temporary"
     ],
     "answer": "if",
     "meaning": "만약 ~라면",
@@ -7031,10 +7031,10 @@
     "word_id": "EN_E_0012",
     "prompt": "unless",
     "choices": [
+      "이것들",
       "~하지 않는 한",
-      "~할 때마다",
-      "그녀 자신",
-      "유용한"
+      "그러므로",
+      "분명히"
     ],
     "answer": "~하지 않는 한",
     "meaning": "~하지 않는 한",
@@ -7045,10 +7045,10 @@
     "word_id": "EN_E_0012",
     "prompt": "~하지 않는 한",
     "choices": [
+      "behavior",
+      "that",
       "unless",
-      "culture",
-      "local",
-      "already"
+      "hardly"
     ],
     "answer": "unless",
     "meaning": "~하지 않는 한",
@@ -7059,10 +7059,10 @@
     "word_id": "EN_E_0013",
     "prompt": "when",
     "choices": [
-      "빠른",
-      "소득",
-      "모든 것",
-      "~할 때"
+      "둘 중 하나",
+      "~할 때",
+      "인식하다",
+      "불확실한"
     ],
     "answer": "~할 때",
     "meaning": "~할 때",
@@ -7073,10 +7073,10 @@
     "word_id": "EN_E_0013",
     "prompt": "~할 때",
     "choices": [
-      "structure",
       "when",
-      "control",
-      "too"
+      "affect",
+      "carefully",
+      "relationship"
     ],
     "answer": "when",
     "meaning": "~할 때",
@@ -7087,10 +7087,10 @@
     "word_id": "EN_E_0014",
     "prompt": "whenever",
     "choices": [
-      "주장",
-      "요구하다",
-      "~할 때마다",
-      "그것"
+      "어떤 것",
+      "결과를 낳다",
+      "영향",
+      "~할 때마다"
     ],
     "answer": "~할 때마다",
     "meaning": "~할 때마다",
@@ -7101,10 +7101,10 @@
     "word_id": "EN_E_0014",
     "prompt": "~할 때마다",
     "choices": [
-      "constant",
-      "argue",
-      "whenever",
-      "or"
+      "choice",
+      "these",
+      "collective",
+      "whenever"
     ],
     "answer": "whenever",
     "meaning": "~할 때마다",
@@ -7115,10 +7115,10 @@
     "word_id": "EN_E_0015",
     "prompt": "before",
     "choices": [
-      "부정적인",
-      "다시",
-      "부",
-      "~전에"
+      "~전에",
+      "~할 때마다",
+      "태도",
+      "체계"
     ],
     "answer": "~전에",
     "meaning": "~전에",
@@ -7129,10 +7129,10 @@
     "word_id": "EN_E_0015",
     "prompt": "~전에",
     "choices": [
-      "before",
-      "available",
-      "emphasize",
-      "assume"
+      "though",
+      "realize",
+      "method",
+      "before"
     ],
     "answer": "before",
     "meaning": "~전에",
@@ -7143,10 +7143,10 @@
     "word_id": "EN_E_0016",
     "prompt": "after",
     "choices": [
-      "아직",
-      "누구든지",
       "~후에",
-      "효율적인"
+      "성취하다",
+      "범위",
+      "가능한"
     ],
     "answer": "~후에",
     "meaning": "~후에",
@@ -7157,10 +7157,10 @@
     "word_id": "EN_E_0016",
     "prompt": "~후에",
     "choices": [
-      "these",
+      "focus",
       "after",
-      "while",
-      "process"
+      "whenever",
+      "easy"
     ],
     "answer": "after",
     "meaning": "~후에",
@@ -7171,10 +7171,10 @@
     "word_id": "EN_E_0017",
     "prompt": "until",
     "choices": [
-      "완전히",
-      "~하지 않는 한",
       "~까지",
-      "문화"
+      "아직",
+      "아무도 ~않다",
+      "변화시키다"
     ],
     "answer": "~까지",
     "meaning": "~까지",
@@ -7185,10 +7185,10 @@
     "word_id": "EN_E_0017",
     "prompt": "~까지",
     "choices": [
-      "until",
-      "deal",
-      "but",
-      "respond"
+      "obviously",
+      "anyone",
+      "environmental",
+      "until"
     ],
     "answer": "until",
     "meaning": "~까지",
@@ -7199,10 +7199,10 @@
     "word_id": "EN_E_0018",
     "prompt": "since",
     "choices": [
-      "제한된",
-      "의사소통",
-      "~이후로",
-      "특히"
+      "그때",
+      "인식하다",
+      "문화",
+      "~이후로"
     ],
     "answer": "~이후로",
     "meaning": "~이후로",
@@ -7213,10 +7213,10 @@
     "word_id": "EN_E_0018",
     "prompt": "~이후로",
     "choices": [
-      "impact",
-      "culture",
-      "since",
-      "than"
+      "result",
+      "negative",
+      "affect",
+      "since"
     ],
     "answer": "since",
     "meaning": "~이후로",
@@ -7227,10 +7227,10 @@
     "word_id": "EN_E_0019",
     "prompt": "as",
     "choices": [
-      "그들 자신",
+      "그것 자체",
       "~처럼",
-      "이끌다",
-      "필요한"
+      "변화시키다",
+      "기회"
     ],
     "answer": "~처럼",
     "meaning": "~처럼",
@@ -7241,10 +7241,10 @@
     "word_id": "EN_E_0019",
     "prompt": "~처럼",
     "choices": [
-      "both",
-      "same",
-      "prevent",
-      "as"
+      "culture",
+      "as",
+      "principle",
+      "but"
     ],
     "answer": "as",
     "meaning": "~처럼",
@@ -7255,10 +7255,10 @@
     "word_id": "EN_E_0020",
     "prompt": "than",
     "choices": [
-      "자원",
-      "~보다",
-      "관리하다",
-      "따로"
+      "이것",
+      "이점",
+      "일반적인",
+      "~보다"
     ],
     "answer": "~보다",
     "meaning": "~보다",
@@ -7269,10 +7269,10 @@
     "word_id": "EN_E_0020",
     "prompt": "~보다",
     "choices": [
-      "accessible",
-      "than",
-      "treat",
-      "scale"
+      "provide",
+      "together",
+      "explain",
+      "than"
     ],
     "answer": "than",
     "meaning": "~보다",
@@ -7283,10 +7283,10 @@
     "word_id": "EN_E_0021",
     "prompt": "that",
     "choices": [
+      "따로",
       "그것",
-      "선택",
-      "역할",
-      "맥락"
+      "문제",
+      "~이후로"
     ],
     "answer": "그것",
     "meaning": "그것",
@@ -7297,9 +7297,9 @@
     "word_id": "EN_E_0021",
     "prompt": "그것",
     "choices": [
-      "result",
-      "possible",
-      "analysis",
+      "effect",
+      "actually",
+      "recognize",
       "that"
     ],
     "answer": "that",
@@ -7311,10 +7311,10 @@
     "word_id": "EN_E_0022",
     "prompt": "which",
     "choices": [
-      "그들 자신",
-      "어느 것",
-      "개선하다",
-      "분배"
+      "~이후로",
+      "다른",
+      "항상",
+      "어느 것"
     ],
     "answer": "어느 것",
     "meaning": "어느 것",
@@ -7326,9 +7326,9 @@
     "prompt": "어느 것",
     "choices": [
       "which",
-      "analysis",
-      "hardly",
-      "society"
+      "solution",
+      "common",
+      "likely"
     ],
     "answer": "which",
     "meaning": "어느 것",
@@ -7339,10 +7339,10 @@
     "word_id": "EN_E_0023",
     "prompt": "who",
     "choices": [
-      "이해하다",
-      "결정",
-      "포함하다",
-      "누구"
+      "누구",
+      "곧",
+      "많은",
+      "사회적인"
     ],
     "answer": "누구",
     "meaning": "누구",
@@ -7353,9 +7353,9 @@
     "word_id": "EN_E_0023",
     "prompt": "누구",
     "choices": [
-      "different",
-      "negative",
-      "still",
+      "there",
+      "react",
+      "essential",
       "who"
     ],
     "answer": "who",
@@ -7367,10 +7367,10 @@
     "word_id": "EN_E_0024",
     "prompt": "whom",
     "choices": [
+      "분배",
+      "~할 때마다",
       "누구를",
-      "결과를 낳다",
-      "지지하다",
-      "분명히"
+      "~하지 않는 한"
     ],
     "answer": "누구를",
     "meaning": "누구를",
@@ -7381,10 +7381,10 @@
     "word_id": "EN_E_0024",
     "prompt": "누구를",
     "choices": [
-      "manage",
-      "something",
-      "significant",
-      "whom"
+      "regard",
+      "usually",
+      "whom",
+      "mostly"
     ],
     "answer": "whom",
     "meaning": "누구를",
@@ -7395,10 +7395,10 @@
     "word_id": "EN_E_0025",
     "prompt": "whose",
     "choices": [
+      "기회",
+      "주로",
       "누구의",
-      "부",
-      "소득",
-      "문제"
+      "줄이다"
     ],
     "answer": "누구의",
     "meaning": "누구의",
@@ -7409,10 +7409,10 @@
     "word_id": "EN_E_0025",
     "prompt": "누구의",
     "choices": [
-      "who",
       "whose",
-      "highlight",
-      "now"
+      "now",
+      "slow",
+      "temporary"
     ],
     "answer": "whose",
     "meaning": "누구의",
@@ -7423,10 +7423,10 @@
     "word_id": "EN_E_0026",
     "prompt": "what",
     "choices": [
-      "권위",
-      "책임",
       "무엇",
-      "환경의"
+      "기회",
+      "누구",
+      "지역의"
     ],
     "answer": "무엇",
     "meaning": "무엇",
@@ -7437,10 +7437,10 @@
     "word_id": "EN_E_0026",
     "prompt": "무엇",
     "choices": [
-      "control",
-      "permanent",
+      "significant",
       "what",
-      "relate"
+      "regard",
+      "include"
     ],
     "answer": "what",
     "meaning": "무엇",
@@ -7451,10 +7451,10 @@
     "word_id": "EN_E_0027",
     "prompt": "this",
     "choices": [
-      "방법",
-      "약간",
-      "우리 자신들",
-      "이것"
+      "결과를 낳다",
+      "이것",
+      "그것",
+      "완전히"
     ],
     "answer": "이것",
     "meaning": "이것",
@@ -7465,10 +7465,10 @@
     "word_id": "EN_E_0027",
     "prompt": "이것",
     "choices": [
+      "actually",
       "this",
-      "provide",
-      "difficult",
-      "who"
+      "manage",
+      "policy"
     ],
     "answer": "this",
     "meaning": "이것",
@@ -7479,9 +7479,9 @@
     "word_id": "EN_E_0028",
     "prompt": "that",
     "choices": [
-      "권위",
-      "분석",
-      "비교하다",
+      "한 번",
+      "가능한",
+      "기준",
       "저것"
     ],
     "answer": "저것",
@@ -7493,10 +7493,10 @@
     "word_id": "EN_E_0028",
     "prompt": "저것",
     "choices": [
+      "someone",
+      "community",
       "that",
-      "what",
-      "role",
-      "so"
+      "unless"
     ],
     "answer": "that",
     "meaning": "저것",
@@ -7508,9 +7508,9 @@
     "prompt": "these",
     "choices": [
       "이것들",
-      "적합한",
-      "기회",
-      "해석하다"
+      "관련 있는",
+      "모두",
+      "사소한"
     ],
     "answer": "이것들",
     "meaning": "이것들",
@@ -7521,9 +7521,9 @@
     "word_id": "EN_E_0029",
     "prompt": "이것들",
     "choices": [
-      "society",
-      "later",
-      "deal",
+      "although",
+      "necessary",
+      "related",
       "these"
     ],
     "answer": "these",
@@ -7535,10 +7535,10 @@
     "word_id": "EN_E_0030",
     "prompt": "those",
     "choices": [
-      "지금",
-      "태도",
       "저것들",
-      "원칙"
+      "가능한",
+      "심각하게",
+      "한 번"
     ],
     "answer": "저것들",
     "meaning": "저것들",
@@ -7549,10 +7549,10 @@
     "word_id": "EN_E_0030",
     "prompt": "저것들",
     "choices": [
-      "those",
-      "essential",
-      "normally",
-      "obviously"
+      "anything",
+      "involve",
+      "evidence",
+      "those"
     ],
     "answer": "those",
     "meaning": "저것들",
@@ -7563,10 +7563,10 @@
     "word_id": "EN_E_0031",
     "prompt": "something",
     "choices": [
-      "거의 없는 (불가산)",
+      "직접적으로",
       "무언가",
-      "따로",
-      "드물게"
+      "저것들",
+      "원인"
     ],
     "answer": "무언가",
     "meaning": "무언가",
@@ -7577,10 +7577,10 @@
     "word_id": "EN_E_0031",
     "prompt": "무언가",
     "choices": [
-      "standard",
-      "behavior",
-      "either",
-      "something"
+      "carefully",
+      "while",
+      "something",
+      "everyone"
     ],
     "answer": "something",
     "meaning": "무언가",
@@ -7591,10 +7591,10 @@
     "word_id": "EN_E_0032",
     "prompt": "anything",
     "choices": [
+      "권위",
       "어떤 것",
-      "결정",
-      "구체적인",
-      "한계"
+      "문화의",
+      "논쟁"
     ],
     "answer": "어떤 것",
     "meaning": "어떤 것",
@@ -7605,10 +7605,10 @@
     "word_id": "EN_E_0032",
     "prompt": "어떤 것",
     "choices": [
-      "power",
-      "anything",
-      "explain",
-      "herself"
+      "too",
+      "argue",
+      "some",
+      "anything"
     ],
     "answer": "anything",
     "meaning": "어떤 것",
@@ -7619,10 +7619,10 @@
     "word_id": "EN_E_0033",
     "prompt": "nothing",
     "choices": [
-      "위험",
-      "달성하다",
-      "아무도 ~않다",
-      "아무것도 ~않다"
+      "아무것도 ~않다",
+      "기능",
+      "개인의",
+      "접근 가능한"
     ],
     "answer": "아무것도 ~않다",
     "meaning": "아무것도 ~않다",
@@ -7633,10 +7633,10 @@
     "word_id": "EN_E_0033",
     "prompt": "아무것도 ~않다",
     "choices": [
-      "change",
-      "partly",
       "nothing",
-      "many"
+      "important",
+      "relevant",
+      "analyze"
     ],
     "answer": "nothing",
     "meaning": "아무것도 ~않다",
@@ -7647,10 +7647,10 @@
     "word_id": "EN_E_0034",
     "prompt": "everything",
     "choices": [
+      "모두",
       "모든 것",
-      "가끔",
-      "생산하다",
-      "~후에"
+      "깨닫다",
+      "둘 다 ~아닌"
     ],
     "answer": "모든 것",
     "meaning": "모든 것",
@@ -7662,9 +7662,9 @@
     "prompt": "모든 것",
     "choices": [
       "everything",
-      "barely",
-      "slightly",
-      "policy"
+      "allow",
+      "anything",
+      "manage"
     ],
     "answer": "everything",
     "meaning": "모든 것",
@@ -7675,10 +7675,10 @@
     "word_id": "EN_E_0035",
     "prompt": "someone",
     "choices": [
-      "누군가",
-      "오직",
-      "가치",
-      "영향"
+      "중대한",
+      "가장 많은",
+      "항상",
+      "누군가"
     ],
     "answer": "누군가",
     "meaning": "누군가",
@@ -7689,10 +7689,10 @@
     "word_id": "EN_E_0035",
     "prompt": "누군가",
     "choices": [
-      "especially",
-      "nearly",
-      "directly",
-      "someone"
+      "value",
+      "society",
+      "someone",
+      "all"
     ],
     "answer": "someone",
     "meaning": "누군가",
@@ -7703,10 +7703,10 @@
     "word_id": "EN_E_0036",
     "prompt": "anyone",
     "choices": [
-      "두 번",
-      "어떤 것",
-      "연결하다",
-      "누구든지"
+      "거의 없는 (가산)",
+      "의존하다",
+      "누구든지",
+      "접근법"
     ],
     "answer": "누구든지",
     "meaning": "누구든지",
@@ -7717,10 +7717,10 @@
     "word_id": "EN_E_0036",
     "prompt": "누구든지",
     "choices": [
-      "instead",
       "anyone",
-      "economic",
-      "access"
+      "income",
+      "form",
+      "various"
     ],
     "answer": "anyone",
     "meaning": "누구든지",
@@ -7731,10 +7731,10 @@
     "word_id": "EN_E_0037",
     "prompt": "no one",
     "choices": [
-      "창조하다",
-      "아무도 ~않다",
-      "우리 자신들",
-      "체계"
+      "~후에",
+      "세계적인",
+      "~하지 않는 한",
+      "아무도 ~않다"
     ],
     "answer": "아무도 ~않다",
     "meaning": "아무도 ~않다",
@@ -7745,10 +7745,10 @@
     "word_id": "EN_E_0037",
     "prompt": "아무도 ~않다",
     "choices": [
-      "social",
+      "already",
+      "depend",
       "no one",
-      "population",
-      "theory"
+      "trend"
     ],
     "answer": "no one",
     "meaning": "아무도 ~않다",
@@ -7760,9 +7760,9 @@
     "prompt": "everyone",
     "choices": [
       "모두",
-      "연구",
-      "모든",
-      "야기하다"
+      "제안하다",
+      "소득",
+      "도움이 되는"
     ],
     "answer": "모두",
     "meaning": "모두",
@@ -7773,10 +7773,10 @@
     "word_id": "EN_E_0038",
     "prompt": "모두",
     "choices": [
-      "carefully",
-      "everyone",
-      "there",
-      "unlikely"
+      "increase",
+      "require",
+      "develop",
+      "everyone"
     ],
     "answer": "everyone",
     "meaning": "모두",
@@ -7787,10 +7787,10 @@
     "word_id": "EN_E_0039",
     "prompt": "myself",
     "choices": [
+      "방법",
+      "드물게",
       "나 자신",
-      "모든 것",
-      "매우",
-      "어디든지"
+      "가능한"
     ],
     "answer": "나 자신",
     "meaning": "나 자신",
@@ -7801,9 +7801,9 @@
     "word_id": "EN_E_0039",
     "prompt": "나 자신",
     "choices": [
-      "slow",
-      "deal",
-      "almost",
+      "power",
+      "general",
+      "many",
       "myself"
     ],
     "answer": "myself",
@@ -7815,10 +7815,10 @@
     "word_id": "EN_E_0040",
     "prompt": "yourself",
     "choices": [
-      "어딘가에",
-      "강하게",
-      "누구",
-      "너 자신"
+      "요구하다",
+      "너 자신",
+      "그러한",
+      "정의하다"
     ],
     "answer": "너 자신",
     "meaning": "너 자신",
@@ -7829,10 +7829,10 @@
     "word_id": "EN_E_0040",
     "prompt": "너 자신",
     "choices": [
-      "later",
+      "relationship",
       "yourself",
-      "certain",
-      "cultural"
+      "role",
+      "everyone"
     ],
     "answer": "yourself",
     "meaning": "너 자신",
@@ -7843,10 +7843,10 @@
     "word_id": "EN_E_0041",
     "prompt": "himself",
     "choices": [
-      "일부",
-      "주장하다",
-      "거의 없는 (불가산)",
-      "그 자신"
+      "그 자신",
+      "분배",
+      "오직",
+      "해결책"
     ],
     "answer": "그 자신",
     "meaning": "그 자신",
@@ -7857,10 +7857,10 @@
     "word_id": "EN_E_0041",
     "prompt": "그 자신",
     "choices": [
-      "themselves",
-      "certain",
-      "simple",
-      "himself"
+      "difficult",
+      "himself",
+      "recent",
+      "specific"
     ],
     "answer": "himself",
     "meaning": "그 자신",
@@ -7871,10 +7871,10 @@
     "word_id": "EN_E_0042",
     "prompt": "herself",
     "choices": [
-      "그녀 자신",
-      "불확실한",
-      "누구의",
-      "영향을 미치다"
+      "세계적인",
+      "어디에나",
+      "생산하다",
+      "그녀 자신"
     ],
     "answer": "그녀 자신",
     "meaning": "그녀 자신",
@@ -7885,10 +7885,10 @@
     "word_id": "EN_E_0042",
     "prompt": "그녀 자신",
     "choices": [
-      "actually",
-      "never",
-      "interpret",
-      "herself"
+      "easily",
+      "value",
+      "herself",
+      "achieve"
     ],
     "answer": "herself",
     "meaning": "그녀 자신",
@@ -7899,10 +7899,10 @@
     "word_id": "EN_E_0043",
     "prompt": "itself",
     "choices": [
-      "그것 자체",
-      "어느 것",
-      "~할 때",
-      "도전"
+      "불확실한",
+      "제안하다",
+      "나 자신",
+      "그것 자체"
     ],
     "answer": "그것 자체",
     "meaning": "그것 자체",
@@ -7913,10 +7913,10 @@
     "word_id": "EN_E_0043",
     "prompt": "그것 자체",
     "choices": [
+      "then",
       "itself",
-      "easily",
-      "few",
-      "describe"
+      "attitude",
+      "as"
     ],
     "answer": "itself",
     "meaning": "그것 자체",
@@ -7927,10 +7927,10 @@
     "word_id": "EN_E_0044",
     "prompt": "ourselves",
     "choices": [
-      "사소한",
-      "~하지 않는 한",
+      "곧",
+      "이것",
       "우리 자신들",
-      "쉬운"
+      "대부분"
     ],
     "answer": "우리 자신들",
     "meaning": "우리 자신들",
@@ -7941,10 +7941,10 @@
     "word_id": "EN_E_0044",
     "prompt": "우리 자신들",
     "choices": [
-      "ourselves",
-      "reduce",
-      "cultural",
-      "somewhere"
+      "each",
+      "result",
+      "permanent",
+      "ourselves"
     ],
     "answer": "ourselves",
     "meaning": "우리 자신들",
@@ -7955,10 +7955,10 @@
     "word_id": "EN_E_0045",
     "prompt": "themselves",
     "choices": [
-      "도전",
-      "건설하다",
-      "사회적인",
-      "그들 자신"
+      "그들 자신",
+      "성취하다",
+      "적응하다",
+      "어떤 것"
     ],
     "answer": "그들 자신",
     "meaning": "그들 자신",
@@ -7969,10 +7969,10 @@
     "word_id": "EN_E_0045",
     "prompt": "그들 자신",
     "choices": [
-      "nearly",
-      "mostly",
       "themselves",
-      "again"
+      "then",
+      "involve",
+      "form"
     ],
     "answer": "themselves",
     "meaning": "그들 자신",
@@ -7983,10 +7983,10 @@
     "word_id": "EN_E_0046",
     "prompt": "each",
     "choices": [
-      "반대하다",
-      "창조하다",
-      "개선하다",
-      "각각"
+      "~전에",
+      "각각",
+      "전통적인",
+      "모든 것"
     ],
     "answer": "각각",
     "meaning": "각각",
@@ -7997,10 +7997,10 @@
     "word_id": "EN_E_0046",
     "prompt": "각각",
     "choices": [
-      "quite",
-      "connect",
-      "recognize",
-      "each"
+      "little",
+      "each",
+      "easy",
+      "impossible"
     ],
     "answer": "each",
     "meaning": "각각",
@@ -8011,9 +8011,9 @@
     "word_id": "EN_E_0047",
     "prompt": "every",
     "choices": [
-      "적응하다",
-      "이점",
-      "함께",
+      "해석하다",
+      "부정적인",
+      "형성하다",
       "모든"
     ],
     "answer": "모든",
@@ -8025,10 +8025,10 @@
     "word_id": "EN_E_0047",
     "prompt": "모든",
     "choices": [
-      "little",
+      "influence",
+      "barely",
       "every",
-      "clear",
-      "major"
+      "yet"
     ],
     "answer": "every",
     "meaning": "모든",
@@ -8040,9 +8040,9 @@
     "prompt": "either",
     "choices": [
       "둘 중 하나",
-      "주요한",
-      "줄이다",
-      "~보다"
+      "결정",
+      "위험",
+      "효율적인"
     ],
     "answer": "둘 중 하나",
     "meaning": "둘 중 하나",
@@ -8053,10 +8053,10 @@
     "word_id": "EN_E_0048",
     "prompt": "둘 중 하나",
     "choices": [
-      "choice",
-      "positive",
-      "constant",
-      "either"
+      "research",
+      "but",
+      "either",
+      "important"
     ],
     "answer": "either",
     "meaning": "둘 중 하나",
@@ -8067,9 +8067,9 @@
     "word_id": "EN_E_0049",
     "prompt": "neither",
     "choices": [
-      "부",
-      "지지하다",
-      "그것",
+      "실패하다",
+      "따로",
+      "효율적인",
       "둘 다 ~아닌"
     ],
     "answer": "둘 다 ~아닌",
@@ -8081,10 +8081,10 @@
     "word_id": "EN_E_0049",
     "prompt": "둘 다 ~아닌",
     "choices": [
+      "react",
+      "cultural",
       "neither",
-      "yourself",
-      "argument",
-      "concept"
+      "culture"
     ],
     "answer": "neither",
     "meaning": "둘 다 ~아닌",
@@ -8095,9 +8095,9 @@
     "word_id": "EN_E_0050",
     "prompt": "both",
     "choices": [
-      "이론",
-      "유용한",
-      "비교하다",
+      "더 많은",
+      "직접적으로",
+      "여전히",
       "둘 다"
     ],
     "answer": "둘 다",
@@ -8109,10 +8109,10 @@
     "word_id": "EN_E_0050",
     "prompt": "둘 다",
     "choices": [
-      "both",
-      "rather",
-      "issue",
-      "obviously"
+      "someone",
+      "then",
+      "handle",
+      "both"
     ],
     "answer": "both",
     "meaning": "둘 다",
@@ -8123,10 +8123,10 @@
     "word_id": "EN_E_0051",
     "prompt": "all",
     "choices": [
-      "태도",
-      "효과적인",
+      "사소한",
       "모두",
-      "저것"
+      "필요한",
+      "명확한"
     ],
     "answer": "모두",
     "meaning": "모두",
@@ -8137,10 +8137,10 @@
     "word_id": "EN_E_0051",
     "prompt": "모두",
     "choices": [
-      "partly",
-      "more",
+      "seriously",
       "all",
-      "major"
+      "same",
+      "environment"
     ],
     "answer": "all",
     "meaning": "모두",
@@ -8151,10 +8151,10 @@
     "word_id": "EN_E_0052",
     "prompt": "some",
     "choices": [
+      "해로운",
       "일부",
-      "직접적으로",
-      "달성하다",
-      "책임"
+      "그녀 자신",
+      "모든"
     ],
     "answer": "일부",
     "meaning": "일부",
@@ -8165,9 +8165,9 @@
     "word_id": "EN_E_0052",
     "prompt": "일부",
     "choices": [
-      "treat",
-      "everyone",
-      "few",
+      "collective",
+      "negative",
+      "rapid",
       "some"
     ],
     "answer": "some",
@@ -8179,10 +8179,10 @@
     "word_id": "EN_E_0053",
     "prompt": "many",
     "choices": [
-      "거의 ~않다",
-      "영향을 미치다",
-      "그렇지 않으면",
-      "많은"
+      "조심스럽게",
+      "많은",
+      "제공하다",
+      "개인"
     ],
     "answer": "많은",
     "meaning": "많은",
@@ -8193,10 +8193,10 @@
     "word_id": "EN_E_0053",
     "prompt": "많은",
     "choices": [
-      "many",
-      "impact",
-      "whose",
-      "require"
+      "sometimes",
+      "easily",
+      "most",
+      "many"
     ],
     "answer": "many",
     "meaning": "많은",
@@ -8207,10 +8207,10 @@
     "word_id": "EN_E_0054",
     "prompt": "much",
     "choices": [
-      "분명한",
-      "~할 때마다",
-      "세계적인",
-      "많은 (불가산)"
+      "통제",
+      "많은 (불가산)",
+      "대신에",
+      "조절하다"
     ],
     "answer": "많은 (불가산)",
     "meaning": "많은 (불가산)",
@@ -8221,10 +8221,10 @@
     "word_id": "EN_E_0054",
     "prompt": "많은 (불가산)",
     "choices": [
+      "everywhere",
       "much",
-      "after",
-      "this",
-      "impossible"
+      "depend",
+      "likely"
     ],
     "answer": "much",
     "meaning": "많은 (불가산)",
@@ -8235,10 +8235,10 @@
     "word_id": "EN_E_0055",
     "prompt": "few",
     "choices": [
-      "또는",
-      "분석",
+      "자원",
       "거의 없는 (가산)",
-      "흔한"
+      "효율적인",
+      "결과를 낳다"
     ],
     "answer": "거의 없는 (가산)",
     "meaning": "거의 없는 (가산)",
@@ -8249,10 +8249,10 @@
     "word_id": "EN_E_0055",
     "prompt": "거의 없는 (가산)",
     "choices": [
+      "herself",
+      "as",
       "few",
-      "collective",
-      "attitude",
-      "essential"
+      "only"
     ],
     "answer": "few",
     "meaning": "거의 없는 (가산)",
@@ -8263,10 +8263,10 @@
     "word_id": "EN_E_0056",
     "prompt": "little",
     "choices": [
-      "가끔",
       "거의 없는 (불가산)",
-      "효과적인",
-      "비슷한"
+      "방법",
+      "위험",
+      "분석하다"
     ],
     "answer": "거의 없는 (불가산)",
     "meaning": "거의 없는 (불가산)",
@@ -8277,10 +8277,10 @@
     "word_id": "EN_E_0056",
     "prompt": "거의 없는 (불가산)",
     "choices": [
-      "useful",
+      "various",
       "little",
-      "only",
-      "although"
+      "decision",
+      "together"
     ],
     "answer": "little",
     "meaning": "거의 없는 (불가산)",
@@ -8291,10 +8291,10 @@
     "word_id": "EN_E_0057",
     "prompt": "more",
     "choices": [
-      "쉽게",
-      "더 많은",
-      "지금",
-      "막다"
+      "~전에",
+      "유지하다",
+      "대신에",
+      "더 많은"
     ],
     "answer": "더 많은",
     "meaning": "더 많은",
@@ -8305,10 +8305,10 @@
     "word_id": "EN_E_0057",
     "prompt": "더 많은",
     "choices": [
-      "many",
-      "more",
-      "varied",
-      "power"
+      "debate",
+      "which",
+      "simple",
+      "more"
     ],
     "answer": "more",
     "meaning": "더 많은",
@@ -8319,10 +8319,10 @@
     "word_id": "EN_E_0058",
     "prompt": "most",
     "choices": [
-      "구조",
-      "~하는 동안",
-      "영구적인",
-      "가장 많은"
+      "주장하다",
+      "역할",
+      "가장 많은",
+      "지지하다"
     ],
     "answer": "가장 많은",
     "meaning": "가장 많은",
@@ -8333,10 +8333,10 @@
     "word_id": "EN_E_0058",
     "prompt": "가장 많은",
     "choices": [
-      "interpret",
-      "standard",
-      "develop",
-      "most"
+      "build",
+      "most",
+      "though",
+      "stable"
     ],
     "answer": "most",
     "meaning": "가장 많은",
@@ -8348,9 +8348,9 @@
     "prompt": "such",
     "choices": [
       "그러한",
-      "관련시키다",
-      "적합한",
-      "도전"
+      "경제의",
+      "형성하다",
+      "의사소통"
     ],
     "answer": "그러한",
     "meaning": "그러한",
@@ -8361,10 +8361,10 @@
     "word_id": "EN_E_0059",
     "prompt": "그러한",
     "choices": [
-      "constant",
+      "herself",
+      "easy",
       "such",
-      "almost",
-      "regard"
+      "principle"
     ],
     "answer": "such",
     "meaning": "그러한",
